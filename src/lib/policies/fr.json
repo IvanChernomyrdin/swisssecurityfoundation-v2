@@ -1,0 +1,118 @@
+{
+  "intro": {
+    "title": "Introduction",
+    "text": "Cette notice décrit le traitement des informations lors de la visite du site de démonstration ou de l’envoi d’un message via le formulaire."
+  },
+  "controller": {
+    "title": "Responsable du traitement",
+    "text": "Arven Ridge Digital est une marque de portfolio. Le responsable du projet traite les demandes. Utilisez le formulaire pour toute question de confidentialité. L’adresse et le téléphone affichés sont des exemples."
+  },
+  "data": {
+    "title": "Données personnelles traitées",
+    "text": "Le formulaire demande votre nom, votre adresse de réponse et votre message. Des données de connexion comme l’adresse IP et l’heure d’accès peuvent être traitées pour servir les pages et limiter les abus."
+  },
+  "forms": {
+    "title": "Formulaire de contact et e-mail",
+    "text": "Les messages sont transmis via Resend à la boîte du responsable pour consulter les demandes et y répondre. Le site ne conserve pas les envois dans la base du journal. N’envoyez ni mot de passe, ni clé privée, ni code d’accès, ni pièce confidentielle."
+  },
+  "communications": {
+    "title": "Telegram et messagerie",
+    "text": "La démo conserve soldes fictifs, favoris, notes, profil, noms et tailles des fichiers dans ce navigateur. Effacement dans Sécurité. Telegram ouvre une discussion privée sans données du formulaire."
+  },
+  "technical": {
+    "title": "Informations techniques",
+    "text": "L’hébergeur reçoit les informations techniques des requêtes. Le formulaire utilise l’adresse de connexion pour limiter les envois répétés."
+  },
+  "storage": {
+    "title": "Cookies et stockage local",
+    "text": "Le navigateur conserve la langue et le thème. Le cookie de session dure jusqu’à 12 heures. Le serveur stocke le profil, le hachage du mot de passe, les sessions et les transactions virtuelles. Une réinitialisation archive les opérations. Les notes et noms de fichiers restent dans l’onglet."
+  },
+  "providers": {
+    "title": "Services tiers",
+    "text": "Le projet utilise Cloudflare Workers pour l’hébergement, Resend pour les messages et OpenStreetMap pour les cartes. L’affichage de la carte ou l’ouverture de Telegram peut transmettre des données de connexion à ce service."
+  },
+  "sources": {
+    "title": "Journal et sources externes",
+    "text": "Le journal peut citer des sources externes. Leurs propres politiques de confidentialité s’appliquent aux visites de ces sites."
+  },
+  "retention": {
+    "title": "Conservation des données",
+    "text": "Les messages peuvent rester dans la boîte du projet pendant le traitement et le suivi. L’hébergeur et le prestataire de messagerie appliquent leurs propres paramètres de conservation."
+  },
+  "security": {
+    "title": "Sécurité des informations",
+    "text": "Le serveur valide les champs et limite les envois répétés. La clé de messagerie reste côté serveur. Utilisez un canal convenu séparément pour les informations sensibles."
+  },
+  "international": {
+    "title": "Traitement international",
+    "text": "Les prestataires d’hébergement et de messagerie peuvent traiter les données dans d’autres pays. Consultez leurs notices pour connaître leurs infrastructures et pratiques."
+  },
+  "rights": {
+    "title": "Droits des personnes",
+    "text": "Selon le droit applicable, vous pouvez demander l’accès, la rectification ou l’effacement, ou vous opposer à certains traitements. Utilisez le formulaire. Votre identité pourra être vérifiée avant toute communication de données."
+  },
+  "updates": {
+    "title": "Mises à jour de la politique",
+    "text": "La notice peut évoluer si les fonctionnalités ou les prestataires changent. La version à jour figure sur cette page."
+  },
+  "organization": {
+    "title": "Organisation et coordonnées",
+    "text": "Arven Ridge Digital est une marque fictive de portfolio. La carte de Zurich et les coordonnées sont illustratives. Les questions sur le projet peuvent être envoyées via le formulaire."
+  },
+  "scope": {
+    "title": "Domaines d’activité",
+    "text": "Le site montre une présentation en ligne de l’analyse numérique, de l’investigation technique et de l’évaluation de sécurité. L’espace client est un prototype. Le site ne détient, ne gère et ne transfère aucun avoir de client."
+  },
+  "responsibility": {
+    "title": "Responsabilité éditoriale",
+    "text": "Les articles et exemples sont informatifs. Vérifiez les informations importantes auprès des sources primaires et de la documentation technique actuelle."
+  },
+  "results": {
+    "title": "Absence de garantie de résultat",
+    "text": "Les constats dépendent de la qualité et de la disponibilité des preuves. Une transaction ne prouve à elle seule ni le contrôle d’une adresse ni la récupération des fonds."
+  },
+  "copyright": {
+    "title": "Propriété intellectuelle",
+    "text": "Les textes, images et sources peuvent être protégés. Les ressources tierces restent soumises à leurs licences. Les sources du relief sont créditées ci-dessous."
+  },
+  "links": {
+    "title": "Liens et sources externes",
+    "text": "Les cartes, la messagerie et les références peuvent ouvrir des services tiers, dont les opérateurs gèrent le contenu et la disponibilité."
+  },
+  "email": {
+    "title": "Communications électroniques",
+    "text": "Utilisez le formulaire pour les demandes générales. Évitez les identifiants, clés privées et dossiers confidentiels dans les messages ordinaires."
+  },
+  "law": {
+    "title": "Droit applicable",
+    "text": "Les protections légales impératives restent applicables. La démonstration ne conclut aucun contrat et ne fixe pas de juridiction."
+  },
+  "commitment": {
+    "title": "Notre engagement",
+    "text": "Le projet vise à rendre les informations essentielles et la navigation utilisables avec différents appareils et modes de saisie."
+  },
+  "standards": {
+    "title": "Normes d’accessibilité",
+    "text": "Le niveau AA des WCAG 2.2 est l’objectif de conception. Cette déclaration ne revendique ni certification indépendante ni conformité intégrale."
+  },
+  "design": {
+    "title": "Conception accessible du site",
+    "text": "Les pages utilisent des titres, des commandes nommées et une mise en page adaptative. Tab permet de passer d’une commande à l’autre. Le formulaire indique le résultat de l’envoi. Sur la page de l’équipe, balayez horizontalement ou utilisez les flèches. Entrée ouvre une fiche et Échap la ferme."
+  },
+  "animation": {
+    "title": "Animation et contenu 3D",
+    "text": "Les flèches, la molette, le geste vertical et les commandes à l’écran changent d’étape. La préférence de mouvement réduit est respectée. Sans WebGL, l’image fixe et les liens restent disponibles."
+  },
+  "limitations": {
+    "title": "Limites éventuelles",
+    "text": "La carte et Telegram sont des services externes dont le comportement peut varier selon les aides techniques. La carte dispose aussi d’un lien direct."
+  },
+  "feedback": {
+    "title": "Retour sur l’accessibilité",
+    "text": "Signalez les difficultés via le formulaire. Indiquez la page, la commande concernée et le résultat observé. Le navigateur ou l’aide technique utilisée peuvent aider au diagnostic."
+  },
+  "improvement": {
+    "title": "Amélioration continue",
+    "text": "L’accessibilité évolue avec la conception et les fonctionnalités. Les retours des visiteurs aident à choisir les prochaines vérifications et améliorations."
+  }
+}

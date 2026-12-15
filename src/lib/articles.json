@@ -1,0 +1,443 @@
+[
+  {
+    "key": "transaction-records",
+    "image": "records",
+    "en": {
+      "category": "Digital assets",
+      "title": "What does a transaction record actually prove?",
+      "body": [
+        "A public record can confirm a transfer between two addresses. The timestamp, amount and network give that event a precise place in a timeline.",
+        "An address alone cannot establish the identity of the person who used it. An exchange may operate an address for many customers, and an individual may have many addresses. A careful report treats the transfer and the identity question separately.",
+        "Keep the network name alongside the transaction identifier. If a receipt uses a platform reference, ask the provider what it represents before connecting the two records."
+      ]
+    },
+    "de": {
+      "category": "Digitale Werte",
+      "title": "Was belegt eine Transaktion wirklich?",
+      "body": [
+        "Ein öffentlicher Eintrag kann eine Übertragung zwischen zwei Adressen belegen. Zeitstempel, Betrag und Netzwerk ordnen das Ereignis zeitlich ein.",
+        "Die Adresse allein belegt keine Identität. Eine Börse kann dieselbe Adresse für viele Personen verwalten. Eine Person kann wiederum viele Adressen nutzen. Ein sorgfältiger Bericht trennt die Transaktion von der Frage nach der Identität.",
+        "Netzwerk und Transaktionskennung gehören zusammen. Lassen Sie sich die Bedeutung einer internen Referenz vom Anbieter erklären."
+      ]
+    },
+    "ru": {
+      "category": "Цифровые активы",
+      "title": "Что можно доказать по записи о переводе?",
+      "body": [
+        "Открытая запись может подтвердить перевод между двумя адресами. Время, сумма и название сети помогают найти место операции в общей хронологии.",
+        "По одному адресу нельзя установить личность владельца. Биржа может использовать один адрес для многих клиентов, а один человек может распоряжаться несколькими адресами. Сведения о переводе и личности владельца проверяют отдельно.",
+        "Запишите сеть рядом с идентификатором. Если на квитанции внутренний номер платформы, уточните у оператора, что он означает."
+      ]
+    },
+    "fr": {
+      "category": "Actifs numériques",
+      "title": "Que prouve un relevé de transaction ?",
+      "body": [
+        "Un registre public peut confirmer un transfert entre deux adresses. L’heure, le montant et le réseau permettent de le situer dans une chronologie.",
+        "Une adresse ne suffit pas à identifier son utilisateur. Une plateforme peut gérer une adresse pour plusieurs clients et une personne peut en utiliser plusieurs. Ces deux questions doivent être examinées séparément.",
+        "Conservez le nom du réseau avec l’identifiant. Demandez au prestataire ce que désigne une référence interne avant de rapprocher les pièces."
+      ]
+    },
+    "it": {
+      "category": "Risorse digitali",
+      "title": "Che cosa dimostra una transazione?",
+      "body": [
+        "Un registro pubblico può confermare un trasferimento tra due indirizzi. L’orario, l’importo e la rete aiutano a collocarlo nella cronologia.",
+        "Un indirizzo da solo non identifica chi lo usa. Una piattaforma può gestire lo stesso indirizzo per più clienti e una persona può usare diversi indirizzi. Il trasferimento e l’identità richiedono verifiche distinte.",
+        "Conserva rete e identificativo insieme. Chiedi al gestore cosa indica un riferimento interno prima di collegare i documenti."
+      ]
+    },
+    "zh": {
+      "category": "数字资产",
+      "title": "交易记录能证明什么？",
+      "body": [
+        "公开记录可以证实两个地址之间发生过转账。时间戳、金额和网络信息有助于确定这笔交易在时间线中的位置。",
+        "单凭地址无法确定使用者身份。交易平台可能为多位客户管理同一地址，而一个人也可能使用多个地址。转账事实和使用者身份需要分别核实。",
+        "同时保留网络名称和交易标识符。对照记录前，请服务商说明平台内部编号的含义。"
+      ]
+    },
+    "date": "2026-04-15",
+    "source": {
+      "name": "NIST IR 8202",
+      "url": "https://csrc.nist.gov/pubs/ir/8202/final"
+    }
+  },
+  {
+    "key": "time-zones",
+    "image": "traces",
+    "en": {
+      "category": "Investigation",
+      "title": "Putting digital events in the right order",
+      "body": [
+        "A receipt says 10:15. A log says 09:16. These records might describe events just one minute apart if the receipt uses Central European Time and the log uses UTC.",
+        "Preserve the original timestamp and its time zone. Add a second column with times in the same zone. Where the source gives no zone, mark the time as uncertain until you can confirm it.",
+        "If both records carry an order number, use it to test the match. A one-minute gap alone is weak evidence that two events belong together."
+      ]
+    },
+    "de": {
+      "category": "Ermittlungen",
+      "title": "Digitale Ereignisse richtig einordnen",
+      "body": [
+        "Ein Beleg zeigt 10:15 Uhr, ein Protokoll 09:16 Uhr. Zwischen den Ereignissen kann nur eine Minute liegen, wenn der Beleg MEZ und das Protokoll UTC verwendet.",
+        "Bewahren Sie die ursprüngliche Uhrzeit samt Zeitzone auf. Ergänzen Sie eine Spalte mit einheitlichen Zeiten. Fehlende Zeitzonen bleiben bis zur Klärung gekennzeichnet.",
+        "Gleichen Sie auch Auftragsnummern ab. Eine Minute Abstand allein ist ein schwacher Hinweis auf einen Zusammenhang."
+      ]
+    },
+    "ru": {
+      "category": "Расследования",
+      "title": "Как восстановить порядок цифровых событий",
+      "body": [
+        "На чеке стоит 10:15, в журнале операций — 09:16. Возможно, между событиями прошла всего минута, если на чеке указано центральноевропейское зимнее время, а в журнале — UTC.",
+        "Сохраните исходные отметки времени вместе с часовыми поясами. Рядом добавьте столбец со временем в одном поясе. Если пояс неизвестен, пометьте эту запись как требующую уточнения.",
+        "Сверьте номер заказа. Разница в минуту сама по себе мало говорит о связи событий."
+      ]
+    },
+    "fr": {
+      "category": "Enquête",
+      "title": "Reconstituer l’ordre des événements",
+      "body": [
+        "Le reçu indique 10 h 15 et le journal 9 h 16. Une seule minute peut séparer les événements si le premier utilise l’heure d’hiver d’Europe centrale et le second le temps universel UTC.",
+        "Conservez l’heure et le fuseau d’origine. Ajoutez une colonne avec les horaires dans un même fuseau. Indiquez les heures incertaines lorsque la source ne précise pas le fuseau.",
+        "Comparez aussi les numéros de commande. Une minute d’écart suffit rarement à relier deux événements."
+      ]
+    },
+    "it": {
+      "category": "Indagini",
+      "title": "Ricostruire la sequenza degli eventi",
+      "body": [
+        "Una ricevuta riporta le 10:15 e un registro le 09:16. Se la prima usa l’ora solare dell’Europa centrale e il secondo l’UTC, gli eventi distano solo un minuto.",
+        "Conserva gli orari originali con i rispettivi fusi orari. Aggiungi una colonna con un fuso comune. Segnala gli orari incerti se la fonte non specifica il fuso.",
+        "Confronta anche i numeri d’ordine. Un minuto di distanza da solo dice poco sul legame tra gli eventi."
+      ]
+    },
+    "zh": {
+      "category": "调查",
+      "title": "如何还原数字事件的先后顺序",
+      "body": [
+        "收据上写着 10:15，日志中记录的时间是 09:16。如果前者采用欧洲中部标准时间，后者采用协调世界时，两件事可能只相差一分钟。",
+        "保留原始时间和时区，另加一列统一时区后的时间。如果来源没有注明时区，请标记为待确认。",
+        "还可核对订单号。仅凭一分钟的间隔很难断定两件事有关。"
+      ]
+    },
+    "date": "2026-06-05",
+    "source": {
+      "name": "NIST SP 800-86",
+      "url": "https://csrc.nist.gov/pubs/sp/800/86/final"
+    }
+  },
+  {
+    "key": "access-review",
+    "image": "control",
+    "en": {
+      "category": "Security",
+      "title": "Who still has access after a project ends?",
+      "body": [
+        "Collaboration leaves a trail of shared folders, guest accounts and invitation links. It is easy to close a project and leave those permissions behind.",
+        "A handover is a good time to review access with the folder owner. Check which collaborators still need the material, close unused invitations and set a date for the next review.",
+        "Keep a record of the decision, the person who approved it and the expiry date of any exceptions. The next reviewer can then focus on what has changed."
+      ]
+    },
+    "de": {
+      "category": "Sicherheit",
+      "title": "Wer hat nach Projektende noch Zugriff?",
+      "body": [
+        "Nach der Zusammenarbeit bleiben oft geteilte Ordner, Gastkonten und Einladungslinks bestehen. Bei Projektabschluss geraten diese Rechte leicht in Vergessenheit.",
+        "Prüfen Sie bei der Übergabe mit den Verantwortlichen, wer die Unterlagen weiterhin benötigt. Schließen Sie ungenutzte Einladungen und planen Sie die nächste Überprüfung.",
+        "Halten Sie Entscheidung, Freigabe und Ablaufdatum jeder Ausnahme fest. So sieht der nächste Prüfer, was sich geändert hat."
+      ]
+    },
+    "ru": {
+      "category": "Безопасность",
+      "title": "У кого остался доступ после завершения проекта?",
+      "body": [
+        "Общие папки, гостевые учётные записи и ссылки на приглашения часто остаются активными после завершения работы.",
+        "При передаче проекта вместе с владельцем папки проверьте, кому ещё нужны материалы. Отзовите неиспользуемые приглашения и назначьте следующую проверку.",
+        "Запишите решение, кто его одобрил и когда истекают исключения. На следующей проверке можно сосредоточиться на изменениях."
+      ]
+    },
+    "fr": {
+      "category": "Sécurité",
+      "title": "Qui a encore accès après la fin du projet ?",
+      "body": [
+        "Dossiers partagés, comptes invités et liens d’invitation restent parfois actifs après la clôture du projet.",
+        "Au moment du transfert, vérifiez avec le propriétaire des dossiers qui a encore besoin des documents. Annulez les invitations inutilisées et fixez la prochaine vérification.",
+        "Notez la décision, la personne qui l’a approuvée et la fin des dérogations. La prochaine revue portera sur les changements."
+      ]
+    },
+    "it": {
+      "category": "Sicurezza",
+      "title": "Chi ha ancora accesso a progetto concluso?",
+      "body": [
+        "Cartelle condivise, account ospiti e link di invito possono restare attivi dopo la conclusione del progetto.",
+        "Al passaggio di consegne verifica con il proprietario delle cartelle chi ha ancora bisogno dei materiali. Revoca gli inviti inutilizzati e fissa il prossimo controllo.",
+        "Registra la decisione, chi l’ha approvata e la scadenza delle deroghe. La prossima verifica potrà concentrarsi sulle modifiche."
+      ]
+    },
+    "zh": {
+      "category": "安全",
+      "title": "项目结束后谁仍有访问权限？",
+      "body": [
+        "项目结束后，共享文件夹、访客账户和邀请链接可能仍然有效。这些权限很容易被忽略。",
+        "交接时，请与文件夹所有者确认谁还需要使用资料，撤销未使用的邀请，并安排下次检查。",
+        "记录决定、审批人和例外权限的截止日期，方便下次复查时关注变更。"
+      ]
+    },
+    "date": "2026-07-14",
+    "source": {
+      "name": "NIST SP 800-53 Rev. 5",
+      "url": "https://doi.org/10.6028/NIST.SP.800-53r5"
+    }
+  },
+  {
+    "key": "evidence-handover",
+    "date": "2026-08-20",
+    "image": "records",
+    "source": {
+      "name": "NIST IR 8387",
+      "url": "https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers"
+    },
+    "en": {
+      "title": "What travels with an evidence file?",
+      "category": "Investigation",
+      "body": [
+        "A provider sends two exports with the same filename. One covers a full week. The other ends at noon on Friday. A filename alone cannot tell the next analyst which one was reviewed.",
+        "NIST’s guide to preserving digital evidence draws attention to how records enter and move through an organisation. Assign each export a reference and note its origin, receipt time and coverage.",
+        "Work on a copy. When handing it over, identify the original, explain any redactions and name the person responsible for the next review."
+      ]
+    },
+    "de": {
+      "title": "Was gehört zur Übergabe einer Datei?",
+      "category": "Ermittlungen",
+      "body": [
+        "Zwei Exporte heißen gleich. Einer deckt die ganze Woche ab, der andere endet am Freitagmittag. Der Dateiname verrät nicht, welcher geprüft wurde.",
+        "Der NIST-Leitfaden zur Beweissicherung behandelt den Weg der Daten. Vergeben Sie je Export eine Kennung und erfassen Sie Herkunft, Empfangszeit und Zeitraum.",
+        "Arbeiten Sie mit einer Kopie. Benennen Sie bei der Übergabe das Original, Schwärzungen und die nächste zuständige Person."
+      ]
+    },
+    "fr": {
+      "title": "Que transmettre avec un fichier de preuve ?",
+      "category": "Enquête",
+      "body": [
+        "Deux exports portent le même nom. L’un couvre toute la semaine, l’autre s’arrête vendredi à midi. Le nom seul ne permet pas de retrouver la version examinée.",
+        "Le guide du NIST sur la conservation des preuves aborde la circulation des données. Attribuez une référence à chaque export et notez origine, réception et période couverte.",
+        "Travaillez sur copie. À la transmission, identifiez l’original, expliquez les masquages et désignez la personne chargée de la suite."
+      ]
+    },
+    "it": {
+      "title": "Cosa accompagna un file di prova?",
+      "category": "Indagini",
+      "body": [
+        "Due esportazioni hanno lo stesso nome. Una copre la settimana, l’altra termina venerdì a mezzogiorno. Dal nome non si capisce quale sia stata esaminata.",
+        "La guida NIST sulla conservazione tratta il percorso dei dati. Assegna un codice a ogni esportazione e annota fonte, ricezione e periodo coperto.",
+        "Lavora su una copia. Alla consegna indica l’originale, gli oscuramenti e il prossimo responsabile."
+      ]
+    },
+    "zh": {
+      "title": "移交证据文件时还要附上什么？",
+      "category": "调查",
+      "body": [
+        "两份导出文件同名。一份覆盖整周，另一份截止到周五中午。仅凭文件名，接手的分析师无法判断审查的是哪一份。",
+        "NIST 的数字证据保存指南关注记录如何进入机构并在内部流转。为每份文件分配编号，注明来源、接收时间和覆盖时段。",
+        "使用副本开展工作。移交时指出原件，解释脱敏内容，并注明下一位复核人。"
+      ]
+    },
+    "ru": {
+      "title": "Что передать вместе с файлом доказательств?",
+      "category": "Расследования",
+      "body": [
+        "Поставщик прислал две одноимённые выгрузки. В одной вся неделя, вторая обрывается в пятницу в полдень. Какую из них изучал аналитик?",
+        "Руководство NIST по сохранению цифровых доказательств рассматривает путь записи внутри организации. Присвойте каждой выгрузке номер, укажите источник, время получения и период.",
+        "Работайте с копией. При передаче укажите оригинал, объясните, что скрыли, и назовите следующего проверяющего."
+      ]
+    }
+  },
+  {
+    "key": "incident-rehearsal",
+    "date": "2026-09-11",
+    "image": "traces",
+    "source": {
+      "name": "NIST SP 800-61 Rev. 3",
+      "url": "https://csrc.nist.gov/Projects/incident-response"
+    },
+    "en": {
+      "title": "Who can call a service back online?",
+      "category": "Security",
+      "body": [
+        "A service has been restored in a test environment. Support wants a reopening time. Engineering is still checking yesterday’s data. Who can make the call?",
+        "NIST’s 2025 incident response guidance connects recovery to decisions made during everyday risk management. Use a short rehearsal to agree on the evidence required before reopening.",
+        "Give one person the decision, another the task of checking a sample of records and a third the customer update. Repeat the exercise with the usual lead absent."
+      ]
+    },
+    "de": {
+      "title": "Wer entscheidet über den Wiederanlauf?",
+      "category": "Sicherheit",
+      "body": [
+        "Ein Dienst läuft im Test. Der Support fragt nach der Freigabe, die Technik prüft noch die Daten von gestern. Wer entscheidet?",
+        "NIST verbindet 2025 die Wiederherstellung mit dem laufenden Risikomanagement. Klären Sie in einer Übung, welche Belege zur Freigabe nötig sind.",
+        "Verteilen Sie Entscheidung, Stichprobe und Kundeninformation auf drei Personen. Wiederholen Sie die Übung ohne die übliche Leitung."
+      ]
+    },
+    "fr": {
+      "title": "Qui décide de remettre le service en ligne ?",
+      "category": "Sécurité",
+      "body": [
+        "Le service fonctionne en test. Le support demande une heure de reprise, mais les ingénieurs vérifient encore les données de la veille. Qui décide ?",
+        "En 2025, le NIST relie la reprise à la gestion courante des risques. Un exercice permet de convenir des vérifications préalables.",
+        "Répartissez décision, contrôle d’un échantillon et communication entre trois personnes. Rejouez le scénario sans le responsable habituel."
+      ]
+    },
+    "it": {
+      "title": "Chi decide di riaprire il servizio?",
+      "category": "Sicurezza",
+      "body": [
+        "Il servizio funziona in prova. L’assistenza chiede un orario, i tecnici controllano ancora i dati di ieri. Chi decide?",
+        "Nel 2025 il NIST lega il ripristino alla gestione ordinaria del rischio. Una breve prova aiuta a concordare quali riscontri servono.",
+        "Affida decisione, verifica a campione e comunicazione a tre persone. Ripeti la prova senza il responsabile abituale."
+      ]
+    },
+    "zh": {
+      "title": "谁来决定服务重新上线？",
+      "category": "安全",
+      "body": [
+        "服务已在测试环境恢复。客服需要知道上线时间，工程师还在核对昨天的数据。谁来拍板？",
+        "NIST 2025 年的事件响应指南将恢复工作与日常风险管理联系起来。用一次短演练约定上线前所需的证据。",
+        "让三个人分别负责决策、抽查记录和通知客户。让平时的负责人缺席，再演练一次。"
+      ]
+    },
+    "ru": {
+      "title": "Кто решает, когда вернуть сервис в работу?",
+      "category": "Безопасность",
+      "body": [
+        "Сервис восстановили на тестовом стенде. Поддержка просит назвать время запуска. Инженеры ещё сверяют вчерашние данные. Кто принимает решение?",
+        "В рекомендациях NIST за 2025 год восстановление связано с повседневным управлением рисками. На короткой тренировке договоритесь, чем подтвердить готовность к запуску.",
+        "Поручите одному человеку решение о запуске, второму выборочную сверку, третьему сообщение клиентам. Повторите упражнение без обычного руководителя."
+      ]
+    }
+  },
+  {
+    "key": "reading-enisa",
+    "date": "2026-10-22",
+    "image": "control",
+    "source": {
+      "name": "ENISA Threat Landscape 2025",
+      "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025"
+    },
+    "en": {
+      "title": "How to read a count of 4,875 incidents",
+      "category": "Security",
+      "body": [
+        "ENISA’s 2025 threat landscape covers 4,875 incidents from July 2024 through June 2025. The publication year can be misleading if your own figures cover a calendar year.",
+        "Start by writing down the observation window and what each source counts. An internal ticketing system may log several calls about a single outage.",
+        "Compare like periods and definitions. For a planning meeting, pick one disruption the team recognises and ask which service would feel its effects first."
+      ]
+    },
+    "de": {
+      "title": "Was sagen 4.875 Vorfälle aus?",
+      "category": "Sicherheit",
+      "body": [
+        "ENISA erfasst im Lagebericht 2025 insgesamt 4.875 Vorfälle von Juli 2024 bis Juni 2025. Eigene Zahlen zum Kalenderjahr decken einen anderen Zeitraum ab.",
+        "Notieren Sie Zeitraum und Zähleinheit. Mehrere Supportanfragen können denselben Ausfall betreffen.",
+        "Vergleichen Sie gleiche Zeiträume und Definitionen. Fragen Sie in der Planung, welcher Dienst eine bekannte Störung zuerst spüren würde."
+      ]
+    },
+    "fr": {
+      "title": "Comment lire un total de 4 875 incidents ?",
+      "category": "Sécurité",
+      "body": [
+        "Le panorama 2025 de l’ENISA couvre 4 875 incidents de juillet 2024 à juin 2025. Vos chiffres annuels peuvent couvrir une autre période.",
+        "Notez la fenêtre et l’unité de mesure. Plusieurs appels au support peuvent concerner une seule panne.",
+        "Alignez périodes et définitions. En réunion, choisissez une perturbation connue et demandez quel service serait touché en premier."
+      ]
+    },
+    "it": {
+      "title": "Come leggere un totale di 4.875 incidenti?",
+      "category": "Sicurezza",
+      "body": [
+        "Il rapporto ENISA 2025 copre 4.875 incidenti da luglio 2024 a giugno 2025. Le statistiche per anno solare coprono mesi diversi.",
+        "Annota periodo e unità di misura. Più segnalazioni possono riferirsi allo stesso disservizio.",
+        "Uniforma periodi e definizioni. In riunione scegli un guasto noto e chiedi quale servizio ne risentirebbe per primo."
+      ]
+    },
+    "zh": {
+      "title": "如何解读 4,875 起事件？",
+      "category": "安全",
+      "body": [
+        "ENISA 2025 年威胁态势报告涵盖 2024 年 7 月至 2025 年 6 月的 4,875 起事件。按自然年计算的内部数据覆盖不同时间段。",
+        "先记录统计周期和计数单位。一次故障可能对应多张客服工单。",
+        "对齐时间和定义。开会时选一种大家熟悉的中断，讨论哪个服务会最先受到影响。"
+      ]
+    },
+    "ru": {
+      "title": "Как читать отчёт о 4 875 инцидентах?",
+      "category": "Безопасность",
+      "body": [
+        "В обзоре ENISA за 2025 год рассмотрено 4 875 инцидентов с июля 2024 по июнь 2025 года. Сравнение с календарным годом смещает окно наблюдения.",
+        "Уточните период и единицу учёта. Внутренний сервис поддержки может зарегистрировать несколько звонков по одному сбою.",
+        "Сравнивайте одинаковые периоды и определения. На планёрке выберите знакомый сбой и обсудите, какой сервис пострадает первым."
+      ]
+    }
+  },
+  {
+    "key": "recovery-contacts",
+    "date": "2026-11-18",
+    "image": "records",
+    "source": {
+      "name": "NIST SP 800-63B-4",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html"
+    },
+    "en": {
+      "title": "When the recovery contact has moved on",
+      "category": "Security",
+      "body": [
+        "Imagine losing the device you use to sign in. The recovery contact is a former colleague. The team only discovers this when it needs access.",
+        "NIST describes several recovery methods, including saved codes and previously designated contacts. Check which methods your service supports and who is authorised to maintain them.",
+        "Include recovery ownership in handovers. Record the responsible role and last review date. Keep the codes themselves out of tickets and shared notes."
+      ]
+    },
+    "de": {
+      "title": "Wenn die Kontaktperson nicht mehr da ist",
+      "category": "Sicherheit",
+      "body": [
+        "Das Anmeldegerät geht verloren. Erst jetzt fällt auf, dass die Kontaktperson zur Wiederherstellung ausgeschieden ist.",
+        "NIST nennt unter anderem gespeicherte Codes und vorab benannte Kontakte. Prüfen Sie verfügbare Verfahren und Zuständigkeiten.",
+        "Nehmen Sie die Zuständigkeit in Übergaben auf. Dokumentieren Sie Rolle und Prüfdatum. Codes gehören weder in Tickets noch in gemeinsame Notizen."
+      ]
+    },
+    "fr": {
+      "title": "Quand le contact de récupération est parti",
+      "category": "Sécurité",
+      "body": [
+        "Un appareil de connexion est perdu. L’équipe découvre alors que le contact de récupération a quitté l’entreprise.",
+        "Le NIST décrit les codes conservés et les contacts désignés à l’avance. Vérifiez les options du service et les personnes habilitées à les gérer.",
+        "Lors du relais, consignez le rôle responsable et la date du contrôle. Gardez les codes hors des tickets et notes partagées."
+      ]
+    },
+    "it": {
+      "title": "Se il contatto di recupero ha lasciato il team",
+      "category": "Sicurezza",
+      "body": [
+        "Si perde il dispositivo di accesso. Solo allora il team scopre che il contatto di recupero ha lasciato l’azienda.",
+        "Il NIST descrive codici conservati e contatti designati in anticipo. Verifica le opzioni del servizio e chi può gestirle.",
+        "Al passaggio di consegne annota ruolo e data di verifica. Tieni i codici fuori dai ticket e dalle note condivise."
+      ]
+    },
+    "zh": {
+      "title": "账户恢复联系人已经离职怎么办？",
+      "category": "安全",
+      "body": [
+        "登录设备丢失后，团队才发现负责账户恢复的同事已经离职。",
+        "NIST 介绍了预存恢复码和预先指定的联系人等方式。核查服务支持哪些方式，以及谁有权维护它们。",
+        "将账户恢复职责纳入交接。记录负责岗位和上次检查日期。切勿将恢复码写入工单或共享笔记。"
+      ]
+    },
+    "ru": {
+      "title": "Если контакт для восстановления доступа уволился",
+      "category": "Безопасность",
+      "body": [
+        "У сотрудника пропало устройство для входа. Только сейчас команда обнаружила, что контакт для восстановления давно уволился.",
+        "NIST описывает несколько вариантов, включая заранее сохранённые коды и назначенные контакты. Уточните, что поддерживает сервис и кто вправе менять настройки.",
+        "Включите эту проверку в передачу дел. Запишите ответственную роль и дату проверки. Сами коды не помещайте в задачи и общие заметки."
+      ]
+    }
+  }
+]

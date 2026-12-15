@@ -1,0 +1,118 @@
+{
+  "intro": {
+    "title": "Einleitung",
+    "text": "Diese Erklärung beschreibt den Umgang mit Daten beim Besuch der Demo-Website oder beim Versand einer Nachricht über das Kontaktformular."
+  },
+  "controller": {
+    "title": "Verantwortliche Stelle",
+    "text": "Arven Ridge Digital ist eine Portfoliomarke. Der Projektbetreiber bearbeitet Anfragen. Nutzen Sie das Kontaktformular für Datenschutzanfragen. Adresse und Telefonnummer sind Beispiele."
+  },
+  "data": {
+    "title": "Verarbeitete Personendaten",
+    "text": "Das Formular fragt nach Name, E-Mail-Adresse und Nachricht. Beim Seitenabruf und zum Schutz vor Missbrauch können Verbindungsdaten wie IP-Adresse und Zugriffszeit verarbeitet werden."
+  },
+  "forms": {
+    "title": "Kontaktformular und E-Mail",
+    "text": "Nachrichten werden über Resend an das Postfach des Betreibers gesendet und zur Bearbeitung der Anfrage verwendet. Die Website speichert Formulareingaben nicht in der Journal-Datenbank. Senden Sie keine Passwörter, privaten Schlüssel, Zugangscodes oder vertraulichen Anhänge."
+  },
+  "communications": {
+    "title": "Telegram und Chat",
+    "text": "Die Demo speichert virtuelle Guthaben, Favoriten, Notizen, Profilangaben, Dateinamen und Größen in diesem Browser. Unter Sicherheit können Sie sie löschen. Telegram öffnet einen persönlichen Chat ohne Formulardaten."
+  },
+  "technical": {
+    "title": "Technische Informationen",
+    "text": "Der Hosting-Dienst erhält technische Anfragedaten. Das Kontaktformular nutzt die Verbindungsadresse zur Begrenzung wiederholter Einsendungen."
+  },
+  "storage": {
+    "title": "Cookies und lokale Speicherung",
+    "text": "Sprache und Design bleiben im Browser. Das Sitzungscookie gilt bis zu 12 Stunden. Der Server speichert Kontodaten, Passwort-Hash, Sitzungen und virtuelle Transaktionen. Beim Zurücksetzen wird der Verlauf archiviert. Notizen und Dateinamen bleiben im Tab."
+  },
+  "providers": {
+    "title": "Dienste Dritter",
+    "text": "Das Projekt nutzt Cloudflare Workers für Hosting, Resend für den Formularversand und OpenStreetMap für Karten. Beim Laden der Karte oder Öffnen von Telegram können Verbindungsdaten an den jeweiligen Dienst gelangen."
+  },
+  "sources": {
+    "title": "Journal und externe Quellen",
+    "text": "Beiträge können auf externe Quellen verweisen. Für diese Websites gelten deren eigene Datenschutzhinweise."
+  },
+  "retention": {
+    "title": "Aufbewahrung von Daten",
+    "text": "Nachrichten können während der Bearbeitung und für Rückfragen im Projektpostfach verbleiben. Hosting- und Versanddienste nutzen ihre eigenen Aufbewahrungseinstellungen."
+  },
+  "security": {
+    "title": "Informationssicherheit",
+    "text": "Das Formular prüft Eingaben auf dem Server und begrenzt wiederholte Einsendungen. Der Versandschlüssel bleibt auf dem Server. Nutzen Sie für vertrauliche Informationen einen gesondert vereinbarten Kanal."
+  },
+  "international": {
+    "title": "Internationale Datenverarbeitung",
+    "text": "Hosting- und E-Mail-Dienste können Daten in anderen Ländern verarbeiten. Ihre Datenschutzhinweise erläutern Infrastruktur und Datenverarbeitung."
+  },
+  "rights": {
+    "title": "Rechte betroffener Personen",
+    "text": "Je nach anwendbarem Recht können Sie Auskunft, Berichtigung oder Löschung verlangen oder einer Verarbeitung widersprechen. Anfragen sind über das Formular möglich. Vor einer Auskunft kann eine Identitätsprüfung nötig sein."
+  },
+  "updates": {
+    "title": "Änderungen dieser Erklärung",
+    "text": "Diese Hinweise können sich bei Änderungen der Funktionen oder Dienstanbieter ändern. Die aktuelle Fassung steht auf dieser Seite."
+  },
+  "organization": {
+    "title": "Organisation und Kontakt",
+    "text": "Arven Ridge Digital ist eine fiktive Marke für ein Portfolioprojekt. Die Karte von Zürich und die Kontaktdaten sind Beispiele. Fragen zum Projekt können Sie über das Formular stellen."
+  },
+  "scope": {
+    "title": "Tätigkeitsbereich",
+    "text": "Die Website zeigt beispielhaft die Online-Darstellung digitaler Analyse, technischer Ermittlungen und Sicherheitsbewertungen. Das Portal ist ein Prototyp. Die Website verwahrt, verwaltet oder überträgt keine Kundenwerte."
+  },
+  "responsibility": {
+    "title": "Verantwortung für Website-Inhalte",
+    "text": "Journalbeiträge und Beispiele dienen der allgemeinen Information. Überprüfen Sie wichtige Angaben anhand von Primärquellen und aktueller technischer Dokumentation."
+  },
+  "results": {
+    "title": "Keine Ergebnisgarantie",
+    "text": "Technische Aussagen hängen von Qualität und Verfügbarkeit der Nachweise ab. Ein Transaktionseintrag allein beweist weder, wer eine Adresse kontrolliert, noch garantiert er eine Rückgewinnung."
+  },
+  "copyright": {
+    "title": "Geistiges Eigentum",
+    "text": "Texte, Grafiken und Materialien können durch Rechte des geistigen Eigentums geschützt sein. Für Inhalte Dritter gelten deren Lizenzen. Geländedaten sind unten ausgewiesen."
+  },
+  "links": {
+    "title": "Externe Links und Quellen",
+    "text": "Karten, Messenger-Links und redaktionelle Verweise können Dienste Dritter öffnen. Deren Betreiber bestimmen Inhalt und Verfügbarkeit selbst."
+  },
+  "email": {
+    "title": "Elektronische Kommunikation",
+    "text": "Nutzen Sie das Formular für allgemeine Anfragen. Senden Sie keine Zugangsdaten, privaten Schlüssel oder vertraulichen Akten in gewöhnlichen Nachrichten."
+  },
+  "law": {
+    "title": "Anwendbares Recht",
+    "text": "Zwingende gesetzliche Schutzvorschriften bleiben anwendbar. Die Demo begründet keinen Dienstleistungsvertrag und legt keinen Gerichtsstand fest."
+  },
+  "commitment": {
+    "title": "Unser Ziel",
+    "text": "Das Projekt soll wesentliche Informationen und Navigation für unterschiedliche Geräte und Eingabemethoden zugänglich machen."
+  },
+  "standards": {
+    "title": "Standards für Barrierefreiheit",
+    "text": "WCAG 2.2 auf Stufe AA dient als Gestaltungsziel. Eine unabhängige Zertifizierung oder vollständige Konformität wird nicht behauptet."
+  },
+  "design": {
+    "title": "Barrierefreie Gestaltung",
+    "text": "Die Seiten verwenden Überschriften, beschriftete Bedienelemente und anpassbare Layouts. Tab wechselt zwischen interaktiven Elementen. Das Formular hat Feldbeschriftungen und meldet das Ergebnis nach dem Absenden. Auf der Teamseite blättern Sie durch Wischen oder mit den Pfeiltasten. Die Eingabetaste öffnet ein Profil, Escape schließt es."
+  },
+  "animation": {
+    "title": "Animation und 3D-Inhalte",
+    "text": "Pfeiltasten, Mausrad, vertikales Wischen und Schaltflächen wechseln die Etappen. Die Einstellung für reduzierte Bewegung wird berücksichtigt. Ohne WebGL bleiben Standbild und Links verfügbar."
+  },
+  "limitations": {
+    "title": "Mögliche Einschränkungen",
+    "text": "Karten und Telegram werden extern betrieben und können sich in assistiven Technologien unterschiedlich verhalten. Für die Karte gibt es auch einen direkten Link."
+  },
+  "feedback": {
+    "title": "Rückmeldungen zur Barrierefreiheit",
+    "text": "Melden Sie Probleme über das Formular. Nennen Sie Seite, Bedienelement und beobachtetes Verhalten. Angaben zu Browser oder assistiver Technik sind hilfreich, wenn Sie sie teilen möchten."
+  },
+  "improvement": {
+    "title": "Laufende Verbesserung",
+    "text": "Barrierefreiheit kann sich mit Gestaltung und Funktionen weiterentwickeln. Rückmeldungen helfen, die nächsten Prüfungen und Verbesserungen zu planen."
+  }
+}

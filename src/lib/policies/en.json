@@ -1,0 +1,118 @@
+{
+  "intro": {
+    "title": "Introduction",
+    "text": "This notice explains how Arven Ridge Digital handles information when you browse the demonstration website or send a message through its contact form."
+  },
+  "controller": {
+    "title": "Data controller",
+    "text": "Arven Ridge Digital is a portfolio brand. The project operator handles inquiries. Use the contact form for privacy requests. The example address and telephone shown on the site are illustrative."
+  },
+  "data": {
+    "title": "Personal information we process",
+    "text": "The form asks for your name, reply email address and message. Connection metadata, such as IP address and access time, may be processed when pages are served or to limit abuse."
+  },
+  "forms": {
+    "title": "Contact forms and email",
+    "text": "Submitted messages go through Resend to the operator’s inbox. The operator uses them to read and answer inquiries. The website does not save form submissions in its journal database. Please leave out passwords, private keys, access codes and sensitive attachments."
+  },
+  "communications": {
+    "title": "Telegram and chat",
+    "text": "The demo stores virtual balances, watchlists, case notes, profile preferences and file names and sizes in this browser. Reset them under Security. The Telegram link opens a personal chat. No form data goes to Telegram."
+  },
+  "technical": {
+    "title": "Technical information",
+    "text": "The hosting service receives technical request details. The contact handler uses the connection address to limit repeated submissions."
+  },
+  "storage": {
+    "title": "Cookies and local storage",
+    "text": "Language and theme stay in the browser. A session cookie lasts up to 12 hours. The server stores account details, a password hash, sessions and virtual transactions. Reset archives the ledger. Notes and file names stay in this tab."
+  },
+  "providers": {
+    "title": "Third-party services",
+    "text": "The project uses Cloudflare Workers for hosting, Resend for form delivery and OpenStreetMap for maps. Loading a map or opening Telegram can disclose connection information to that service."
+  },
+  "sources": {
+    "title": "Journal and external sources",
+    "text": "Journal entries may point to external resources. Those websites handle visits under their own privacy notices."
+  },
+  "retention": {
+    "title": "Data retention",
+    "text": "Messages may remain in the project inbox while the inquiry is handled and for any subsequent follow-up. Hosting and delivery providers apply their own retention settings."
+  },
+  "security": {
+    "title": "Information security",
+    "text": "The contact form validates fields on the server and limits repeated submissions. The mail delivery key is kept on the server. Use a separately agreed channel for sensitive information."
+  },
+  "international": {
+    "title": "International processing",
+    "text": "Hosting and email providers may process information in other countries. Consult their privacy notices for information about their infrastructure and data handling."
+  },
+  "rights": {
+    "title": "Individual rights",
+    "text": "Depending on applicable law, you may be entitled to request access, correction or deletion, or to object to certain processing. Use the contact form to send a request. The operator may need to verify your identity before disclosing information."
+  },
+  "updates": {
+    "title": "Policy updates",
+    "text": "This notice may change when the site’s features or service providers change. The latest version is published on this page."
+  },
+  "organization": {
+    "title": "Organisation and contact information",
+    "text": "Arven Ridge Digital is a fictional brand for a portfolio project. The Zürich map and contact details are illustrative. Send questions about the project through the contact form."
+  },
+  "scope": {
+    "title": "Scope of activities",
+    "text": "The site demonstrates how digital intelligence, technical investigation and security assessments can be presented online. The portal is a prototype. The site does not hold, manage or transfer customer assets."
+  },
+  "responsibility": {
+    "title": "Responsibility for website content",
+    "text": "Journal entries and examples are for general information. Verify important claims against primary sources and current technical guidance before relying on them."
+  },
+  "results": {
+    "title": "No guarantee of results",
+    "text": "Technical findings depend on the quality and availability of evidence. A transaction record alone cannot prove who controls an address or guarantee recovery of assets."
+  },
+  "copyright": {
+    "title": "Intellectual property",
+    "text": "Text, graphics and source materials may be protected by intellectual property rights. Third-party assets remain subject to their own licences. Terrain sources are credited below."
+  },
+  "links": {
+    "title": "External links and sources",
+    "text": "Maps, messaging links and editorial references may open third-party services. The operators of those services control their own content and availability."
+  },
+  "email": {
+    "title": "Electronic communications",
+    "text": "Use the contact form for general inquiries. Avoid including credentials, private keys or confidential case files in ordinary messages."
+  },
+  "law": {
+    "title": "Applicable law",
+    "text": "Mandatory statutory protections remain applicable. The demonstration does not create a service agreement or select a legal jurisdiction."
+  },
+  "commitment": {
+    "title": "Our commitment",
+    "text": "The project aims to make essential information and navigation usable with different devices and input methods."
+  },
+  "standards": {
+    "title": "Accessibility standards",
+    "text": "WCAG 2.2 Level AA is the design target. This statement makes no claim of independent certification or full conformance."
+  },
+  "design": {
+    "title": "Accessible website design",
+    "text": "Pages use headings, labelled controls and responsive layouts. Tab moves between interactive elements. The contact form provides labelled inputs and announces the result after submission. On the team page, swipe horizontally or use the arrow buttons to browse profiles. Press Enter to open a profile and Escape to close it."
+  },
+  "animation": {
+    "title": "Animation and 3D content",
+    "text": "The arrow keys, mouse wheel, vertical swipes and on-screen controls change stages. The browser’s reduced-motion preference is respected. When WebGL is unavailable, the static image and stage links remain available."
+  },
+  "limitations": {
+    "title": "Potential limitations",
+    "text": "Embedded maps and Telegram are operated externally and may behave differently across assistive technologies. The map also has a direct link."
+  },
+  "feedback": {
+    "title": "Accessibility feedback",
+    "text": "Use the contact form to report an issue. Include the page, the control you tried to use and what happened. Browser or assistive technology details are helpful if you can share them."
+  },
+  "improvement": {
+    "title": "Continuous improvement",
+    "text": "Accessibility can improve as the design and features change. Visitor feedback helps identify what to test and improve next."
+  }
+}

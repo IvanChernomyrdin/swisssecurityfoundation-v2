@@ -1,0 +1,118 @@
+{
+  "intro": {
+    "title": "Introduzione",
+    "text": "Questa informativa descrive il trattamento delle informazioni quando visiti il sito dimostrativo o invii un messaggio dal modulo."
+  },
+  "controller": {
+    "title": "Titolare del trattamento",
+    "text": "Arven Ridge Digital è un marchio di portfolio. Il gestore del progetto tratta le richieste. Usa il modulo per questioni di privacy. Indirizzo e telefono mostrati sono dimostrativi."
+  },
+  "data": {
+    "title": "Dati personali trattati",
+    "text": "Il modulo richiede nome, indirizzo di risposta e messaggio. Dati di connessione come IP e orario possono essere trattati per erogare le pagine e limitare gli abusi."
+  },
+  "forms": {
+    "title": "Modulo di contatto ed e-mail",
+    "text": "I messaggi arrivano tramite Resend alla casella del gestore, che li legge e risponde. Gli invii non vengono salvati nel database della rivista. Evita password, chiavi private, codici d’accesso e allegati sensibili."
+  },
+  "communications": {
+    "title": "Telegram e chat",
+    "text": "La demo salva nel browser saldi virtuali, preferiti, note, profilo, nomi e dimensioni dei file. Puoi cancellarli in Sicurezza. Telegram apre una chat privata senza dati del modulo."
+  },
+  "technical": {
+    "title": "Informazioni tecniche",
+    "text": "L’hosting riceve i dettagli tecnici delle richieste. Il modulo usa l’indirizzo di connessione per limitare gli invii ripetuti."
+  },
+  "storage": {
+    "title": "Cookie e archiviazione locale",
+    "text": "Il browser conserva lingua e tema. Il cookie di sessione dura fino a 12 ore. Il server salva profilo, hash della password, sessioni e operazioni virtuali. Il ripristino archivia la cronologia. Note e nomi dei file restano nella scheda."
+  },
+  "providers": {
+    "title": "Servizi di terzi",
+    "text": "Il progetto usa Cloudflare Workers per l’hosting, Resend per la consegna e OpenStreetMap per le mappe. Caricando una mappa o aprendo Telegram, i dati di connessione possono essere trasmessi al relativo servizio."
+  },
+  "sources": {
+    "title": "Rivista e fonti esterne",
+    "text": "Gli articoli possono rimandare a fonti esterne. Tali siti trattano le visite secondo le proprie informative."
+  },
+  "retention": {
+    "title": "Conservazione dei dati",
+    "text": "I messaggi possono rimanere nella casella del progetto per gestire la richiesta e il seguito. Hosting e consegna applicano le proprie impostazioni di conservazione."
+  },
+  "security": {
+    "title": "Sicurezza delle informazioni",
+    "text": "Il server valida i campi e limita gli invii ripetuti. La chiave d’invio resta sul server. Per dati sensibili usa un canale concordato a parte."
+  },
+  "international": {
+    "title": "Trattamento internazionale",
+    "text": "I fornitori di hosting ed e-mail possono trattare dati in altri Paesi. Consulta le rispettive informative per infrastruttura e trattamento."
+  },
+  "rights": {
+    "title": "Diritti delle persone",
+    "text": "Secondo la legge applicabile, puoi chiedere accesso, rettifica o cancellazione oppure opporti a determinati trattamenti. Invia la richiesta tramite il modulo. Prima di comunicare dati può essere necessaria una verifica dell’identità."
+  },
+  "updates": {
+    "title": "Aggiornamenti della politica",
+    "text": "L’informativa può cambiare quando cambiano funzioni o fornitori. Questa pagina pubblica la versione corrente."
+  },
+  "organization": {
+    "title": "Organizzazione e contatti",
+    "text": "Arven Ridge Digital è un marchio fittizio di portfolio. La mappa di Zurigo e i contatti sono dimostrativi. Invia domande sul progetto tramite il modulo."
+  },
+  "scope": {
+    "title": "Ambito delle attività",
+    "text": "Il sito mostra come presentare analisi digitale, indagini tecniche e valutazioni di sicurezza. L’area clienti è un prototipo. Il sito non custodisce, gestisce né trasferisce risorse dei clienti."
+  },
+  "responsibility": {
+    "title": "Responsabilità sui contenuti",
+    "text": "Articoli ed esempi hanno finalità informative. Verifica le informazioni importanti consultando fonti primarie e documentazione tecnica aggiornata."
+  },
+  "results": {
+    "title": "Nessuna garanzia sui risultati",
+    "text": "I risultati dipendono dalla qualità e dalla disponibilità delle prove. Una transazione da sola non prova chi controlli un indirizzo e non garantisce il recupero dei fondi."
+  },
+  "copyright": {
+    "title": "Proprietà intellettuale",
+    "text": "Testi, grafiche e materiali possono essere protetti. Per le risorse di terzi valgono le rispettive licenze. Le fonti del terreno sono indicate sotto."
+  },
+  "links": {
+    "title": "Collegamenti e fonti esterne",
+    "text": "Mappe, messaggistica e riferimenti possono aprire servizi di terzi. I gestori di tali servizi controllano contenuti e disponibilità."
+  },
+  "email": {
+    "title": "Comunicazioni elettroniche",
+    "text": "Usa il modulo per le richieste generali. Non inviare credenziali, chiavi private o fascicoli riservati in messaggi ordinari."
+  },
+  "law": {
+    "title": "Legge applicabile",
+    "text": "Le tutele inderogabili restano applicabili. La dimostrazione non crea un contratto di servizio né stabilisce un foro competente."
+  },
+  "commitment": {
+    "title": "Il nostro impegno",
+    "text": "Il progetto mira a rendere informazioni e navigazione essenziali utilizzabili con dispositivi e modalità di input diversi."
+  },
+  "standards": {
+    "title": "Standard di accessibilità",
+    "text": "WCAG 2.2 livello AA è l’obiettivo di progettazione. Questa dichiarazione non attesta una certificazione indipendente o una conformità completa."
+  },
+  "design": {
+    "title": "Progettazione accessibile",
+    "text": "Le pagine usano titoli, comandi con etichette e layout adattivi. Tab sposta il focus. Il modulo associa le etichette ai campi e comunica l’esito dell’invio. Nella pagina del team scorri in orizzontale o usa le frecce. Invio apre il profilo, Esc lo chiude."
+  },
+  "animation": {
+    "title": "Animazione e contenuti 3D",
+    "text": "Frecce, rotellina, gesto verticale e pulsanti cambiano tappa. La preferenza per il movimento ridotto è rispettata. Senza WebGL restano disponibili l’immagine statica e i link."
+  },
+  "limitations": {
+    "title": "Possibili limitazioni",
+    "text": "Mappe e Telegram sono servizi esterni e il comportamento può variare con le tecnologie assistive. La mappa ha anche un collegamento diretto."
+  },
+  "feedback": {
+    "title": "Segnalazioni di accessibilità",
+    "text": "Segnala problemi tramite il modulo, indicando pagina, comando e risultato. Se puoi, aggiungi il browser o la tecnologia assistiva usata."
+  },
+  "improvement": {
+    "title": "Miglioramento continuo",
+    "text": "L’accessibilità può migliorare con l’evoluzione di design e funzioni. I riscontri aiutano a individuare cosa verificare e migliorare."
+  }
+}

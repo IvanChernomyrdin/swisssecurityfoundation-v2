@@ -1,0 +1,48 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.output/
+.vite/
+.tanstack/
+.wrangler/
+.sites-runtime/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# Logs and OS
+*.log
+.DS_Store
+
+# Media assets
+public/assets/
+public/images/
+public/photos/
+public/*.webp
+public/*.png
+public/*.jpg
+public/*.jpeg
+public/*.gif
+public/*.woff
+public/*.woff2
+public/*.ttf
+public/*.otf
+
+# Archives and temporary files
+*.zip
+*.tar
+*.gz
+*.bak
+*.tmp
+
+# Media assets excluded from repository
+public/assets/
+compose.arven.yml
