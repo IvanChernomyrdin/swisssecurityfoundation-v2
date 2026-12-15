@@ -56,9 +56,9 @@ test("all profiles have translated introductions and fuller biographies", () => 
   }
 });
 
-test("public contact links point to the selected chat", async () => {
+test("Telegram links use the ArvenRidge handle", async () => {
   const { publicContacts } = await import("../src/lib/site.ts");
-  assert.equal(publicContacts.telegramChat, "https://t.me/chernomyrdinjj");
+  assert.equal(publicContacts.telegramChat, "https://t.me/ArvenRidge");
 });
 
 test("portal and form outcomes have labels in every locale", () => {

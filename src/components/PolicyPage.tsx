@@ -1,7 +1,8 @@
+import { ContactDetails } from "./Shell";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/lib/content";
-import { brand, map, publicContacts } from "@/lib/site";
+import { brand, map } from "@/lib/site";
 import en from "@/lib/policies/en.json";
 import de from "@/lib/policies/de.json";
 import zh from "@/lib/policies/zh.json";
@@ -88,15 +89,8 @@ export function PolicyPage({ kind }: { kind: keyof typeof pages }) {
               </h2>
               <p>{text[key].text}</p>
               {key === "organization" && (
-                <address className="policy-address">
-                  <strong>{t("demoContacts")}</strong>
-                  <span>
-                    {brand} · {map.city}
-                  </span>
-                  <span>{publicContacts.website}</span>
-                  <span>{publicContacts.email}</span>
-                  <span>{publicContacts.support}</span>
-                  <span>{publicContacts.phone}</span>
+                <address>
+                  <ContactDetails />
                 </address>
               )}
               {key === "standards" && (

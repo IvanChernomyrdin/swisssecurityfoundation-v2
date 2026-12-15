@@ -1,10 +1,11 @@
 export const brand = "Arven Ridge Digital";
 export const publicContacts = {
+  address: "Arvenhöhe-Promenade 18, 8001 Zürich, CH",
+  phone: "+41 00 482 16 30",
+  supportPhone: "+41 00 482 16 31",
   email: "hello@arvenridge.example",
   support: "support@arvenridge.example",
-  website: "arvenridge.example",
-  phone: "+41 44 XXX XX XX",
-  telegramChat: "https://t.me/chernomyrdinjj",
+  telegramChat: "https://t.me/ArvenRidge",
 };
 
 // Fictional portfolio office. The pin identifies central Zürich, not a registered office.

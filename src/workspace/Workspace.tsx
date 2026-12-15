@@ -150,7 +150,7 @@ function Frame({ page }: { page: Page }) {
     <div className="wd" data-mini={mini}>
       <aside className="wd-side">
         <div className="wd-logo">
-          <Brand />
+          <Brand workspace />
           <button
             onClick={() => compact(!mini)}
             aria-label={t("menu")}
@@ -163,7 +163,7 @@ function Frame({ page }: { page: Page }) {
       </aside>
       <div className="wd-body">
         <header className="wd-top">
-          <Brand />
+          <Brand workspace />
           <span className="wd-crumb">
             {t(groups[sections.findIndex((s) => s.includes(page))])} <b>/</b>{" "}
             {title}

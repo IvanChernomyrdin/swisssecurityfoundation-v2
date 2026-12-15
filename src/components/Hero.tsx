@@ -7,7 +7,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { ArrowDown, ArrowUp, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Crosshair } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { useLanguage } from "@/lib/content";
 import { route } from "@/lib/climb";
@@ -60,7 +60,7 @@ export function Hero({
 
   const active = route[step];
   return (
-    <section ref={hero} className="hero" aria-label="Matterhorn">
+    <section ref={hero} className="hero" aria-label={t("route")}>
       <div className="hero-scene" aria-hidden="true">
         <picture className="hero-poster">
           <img src="/assets/matterhorn.webp" alt="" fetchPriority="high" />
@@ -83,53 +83,45 @@ export function Hero({
       <div className="hero-shade" aria-hidden="true" />
       <div className="frame hero-body">
         <div className="hero-copy">
-          <Link
-            key={active.id}
-            className="chapter"
-            to={`/${active.id}` as const}
-            aria-live="polite"
-          >
-            <h1>{t(active.title)}</h1>
-            <p>{t(active.text)}</p>
-            <span className="hero-detail">
-              {t("learnMore")} <ArrowUpRight size={17} />
-            </span>
-          </Link>
-          <button className="hero-contact" type="button" onClick={contact}>
-            {t("talk")} <ArrowUpRight size={18} />
-          </button>
+          <div className="hero-index" aria-hidden="true">
+            <span /> Arven Ridge Digital
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <div className="chapter" key={active.title}>
+              <h1>{t(active.title)}</h1>
+              <p>{t(active.text)}</p>
+            </div>
+          </div>
+          <div className="hero-actions">
+            <button className="hero-contact" type="button" onClick={contact}>
+              {t("talk")} <ArrowUpRight size={17} />
+            </button>
+            <Link
+              className="hero-detail"
+              to={active.topic ? "/services-membership" : "/about"}
+              search={active.topic ? { topic: active.topic } : {}}
+              hash={active.topic ? "expertise" : undefined}
+            >
+              {t("learnMore")} <ArrowUpRight size={16} />
+            </Link>
+          </div>
         </div>
         <div className="ascent-ui" role="group" aria-label={t("route")}>
-          <button
-            type="button"
-            aria-label={t("backStage")}
-            onClick={() => setStep(step - 1)}
-            disabled={step === 0}
-          >
-            <ArrowUp size={18} />
-          </button>
-          <div className="ascent-stops">
-            {route.map((p, index) => (
-              <button
-                key={p.id}
-                type="button"
-                className="ascent-stop"
-                aria-label={t(p.title)}
-                aria-current={index === step ? "step" : undefined}
-                onClick={() => setStep(index)}
-              >
-                <span />
-              </button>
-            ))}
+          <div className="hero-location" aria-hidden="true">
+            <Crosshair size={14} /> Matterhorn · 45.9764° N &nbsp; 7.6586° E
           </div>
-          <button
-            type="button"
-            aria-label={t("nextStage")}
-            onClick={() => setStep(step + 1)}
-            disabled={step === route.length - 1}
-          >
-            <ArrowDown size={18} />
-          </button>
+          {route.map((p, index) => (
+            <button
+              key={p.title}
+              type="button"
+              className="ascent-stop"
+              aria-current={index === step ? "step" : undefined}
+              onClick={() => setStep(index)}
+            >
+              <span>{String(index + 1).padStart(2, "0")}</span>
+              {t(p.label)}
+            </button>
+          ))}
         </div>
       </div>
     </section>

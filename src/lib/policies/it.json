@@ -1,11 +1,11 @@
 {
   "intro": {
     "title": "Introduzione",
-    "text": "Questa informativa descrive il trattamento delle informazioni quando visiti il sito dimostrativo o invii un messaggio dal modulo."
+    "text": "Questa informativa descrive il trattamento dei dati quando visiti il sito o usi il modulo di contatto."
   },
   "controller": {
     "title": "Titolare del trattamento",
-    "text": "Arven Ridge Digital è un marchio di portfolio. Il gestore del progetto tratta le richieste. Usa il modulo per questioni di privacy. Indirizzo e telefono mostrati sono dimostrativi."
+    "text": "Il gestore del sito risponde alle richieste. Per domande sulla privacy usa il modulo di contatto."
   },
   "data": {
     "title": "Dati personali trattati",
@@ -17,7 +17,7 @@
   },
   "communications": {
     "title": "Telegram e chat",
-    "text": "La demo salva nel browser saldi virtuali, preferiti, note, profilo, nomi e dimensioni dei file. Puoi cancellarli in Sicurezza. Telegram apre una chat privata senza dati del modulo."
+    "text": "Il link a Telegram apre una chat privata. Il modulo di contatto non invia dati a Telegram."
   },
   "technical": {
     "title": "Informazioni tecniche",
@@ -29,7 +29,7 @@
   },
   "providers": {
     "title": "Servizi di terzi",
-    "text": "Il progetto usa Cloudflare Workers per l’hosting, Resend per la consegna e OpenStreetMap per le mappe. Caricando una mappa o aprendo Telegram, i dati di connessione possono essere trasmessi al relativo servizio."
+    "text": "Il sito usa Cloudflare Workers per l’hosting, Resend per la consegna e OpenStreetMap per le mappe. Caricando una mappa o aprendo Telegram, i dati di connessione possono essere trasmessi al relativo servizio."
   },
   "sources": {
     "title": "Rivista e fonti esterne",
@@ -37,7 +37,7 @@
   },
   "retention": {
     "title": "Conservazione dei dati",
-    "text": "I messaggi possono rimanere nella casella del progetto per gestire la richiesta e il seguito. Hosting e consegna applicano le proprie impostazioni di conservazione."
+    "text": "I messaggi possono rimanere nella casella di posta del gestore per gestire la richiesta e il seguito. Hosting e consegna applicano le proprie impostazioni di conservazione."
   },
   "security": {
     "title": "Sicurezza delle informazioni",
@@ -57,11 +57,11 @@
   },
   "organization": {
     "title": "Organizzazione e contatti",
-    "text": "Arven Ridge Digital è un marchio fittizio di portfolio. La mappa di Zurigo e i contatti sono dimostrativi. Invia domande sul progetto tramite il modulo."
+    "text": "Arven Ridge Digital, i profili del team, l’indirizzo postale, i numeri di telefono e gli indirizzi email sono fittizi. La mappa mostra il centro di Zurigo. Per le richieste usa il modulo di contatto."
   },
   "scope": {
     "title": "Ambito delle attività",
-    "text": "Il sito mostra come presentare analisi digitale, indagini tecniche e valutazioni di sicurezza. L’area clienti è un prototipo. Il sito non custodisce, gestisce né trasferisce risorse dei clienti."
+    "text": "L’area clienti simula operazioni con fondi virtuali. Il sito non custodisce, gestisce né trasferisce risorse dei clienti."
   },
   "responsibility": {
     "title": "Responsabilità sui contenuti",
@@ -89,7 +89,7 @@
   },
   "commitment": {
     "title": "Il nostro impegno",
-    "text": "Il progetto mira a rendere informazioni e navigazione essenziali utilizzabili con dispositivi e modalità di input diversi."
+    "text": "Il sito mira a rendere informazioni e navigazione essenziali utilizzabili con dispositivi e modalità di input diversi."
   },
   "standards": {
     "title": "Standard di accessibilità",

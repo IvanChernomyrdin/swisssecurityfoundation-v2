@@ -91,7 +91,7 @@ export function Weather({
   uniforms: Atmosphere;
 }) {
   const dpr = useThree((state) => state.viewport.dpr);
-  const positions = useMemo(() => field(small ? 7300 : 13500), [small]);
+  const positions = useMemo(() => field(small ? 2400 : 4600), [small]);
   const snow = useMemo(
     () => ({ time: uniforms.time, ratio: { value: dpr } }),
     [uniforms, dpr],

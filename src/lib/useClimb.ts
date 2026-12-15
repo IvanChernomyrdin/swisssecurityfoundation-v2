@@ -18,8 +18,13 @@ export function useClimb() {
       setStep((i) => Math.max(0, Math.min(route.length - 1, i + delta)));
     }
 
+    function fits() {
+      return document.documentElement.scrollHeight <= window.innerHeight + 1;
+    }
+
     function atTop() {
       return (
+        fits() &&
         window.scrollY < 2 &&
         !document.querySelector('[role="dialog"], [role="menu"]')
       );
@@ -33,7 +38,6 @@ export function useClimb() {
         Math.abs(e.deltaX) > Math.abs(e.deltaY)
       )
         return;
-      e.preventDefault();
       const now = performance.now();
       const sign = Math.sign(e.deltaY);
       if (
@@ -47,7 +51,7 @@ export function useClimb() {
       last = now;
       direction = sign;
       total += Math.abs(e.deltaY) * (e.deltaMode === 0 ? 1 : 32);
-      if (!locked && total >= 24) {
+      if (!locked && total >= 48) {
         locked = true;
         move(sign);
       }
@@ -82,21 +86,25 @@ export function useClimb() {
       )
         return;
       if (!atTop() || e.altKey || e.ctrlKey || e.metaKey) return;
-      if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
+      if (!["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key))
+        return;
       e.preventDefault();
-      move(e.key === "ArrowDown" ? 1 : -1);
+      move(e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : -1);
     }
 
     function cancel() {
       startY = null;
     }
     function syncTouch() {
-      el.toggleAttribute("data-climbing", window.scrollY < 2);
+      el.toggleAttribute("data-climbing", fits() && window.scrollY < 2);
     }
     syncTouch();
+    const observer = new ResizeObserver(syncTouch);
+    observer.observe(el);
+    window.addEventListener("resize", syncTouch);
     window.addEventListener("scroll", syncTouch, { passive: true });
 
-    window.addEventListener("wheel", wheel, { passive: false });
+    el.addEventListener("wheel", wheel, { passive: true });
     window.addEventListener("keydown", key);
     el.addEventListener("pointerdown", down);
     window.addEventListener("pointerup", up);
@@ -105,7 +113,9 @@ export function useClimb() {
 
     return () => {
       window.removeEventListener("scroll", syncTouch);
-      window.removeEventListener("wheel", wheel);
+      observer.disconnect();
+      window.removeEventListener("resize", syncTouch);
+      el.removeEventListener("wheel", wheel);
       window.removeEventListener("keydown", key);
       el.removeEventListener("pointerdown", down);
       window.removeEventListener("pointerup", up);

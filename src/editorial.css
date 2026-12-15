@@ -183,9 +183,6 @@
 .person:hover img {
   transform: scale(1.055);
 }
-.portrait-credit {
-  font-size: 0.83rem;
-}
 .dialog-body.person-detail {
   width: min(52rem, calc(100% - 1.65rem));
   display: grid;

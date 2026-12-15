@@ -5,7 +5,10 @@ import {
   Check,
   ChevronDown,
   Globe2,
+  Mail,
+  MapPin,
   Menu,
+  Phone,
   MessageCircle,
   Moon,
   Send,
@@ -33,10 +36,15 @@ import {
   DropdownMenuTrigger,
 } from "./ui/dropdown-menu";
 
-export function Brand() {
+export function Brand({ workspace = false }: { workspace?: boolean }) {
   const { t } = useLanguage();
   return (
-    <Link className="brand" to="/" aria-label={brand + " · " + t("home")}>
+    <Link
+      className="brand"
+      to={workspace ? "/app/$page" : "/"}
+      params={workspace ? { page: "dashboard" } : {}}
+      aria-label={brand + " · " + t(workspace ? "dashboard" : "home")}
+    >
       <span className="brand-mark" aria-hidden="true" />
       <span>
         Arven Ridge<span className="brand-sub">Digital</span>
@@ -164,6 +172,37 @@ export function Preferences({
   );
 }
 
+export function ContactDetails({ compact = false }: { compact?: boolean }) {
+  return (
+    <div className="contact-lines">
+      <span>
+        <MapPin size={16} aria-hidden="true" />
+        {publicContacts.address}
+      </span>
+      <span dir="ltr">
+        <Phone size={16} aria-hidden="true" />
+        {publicContacts.phone}
+        {!compact && (
+          <>
+            <br />
+            {publicContacts.supportPhone}
+          </>
+        )}
+      </span>
+      <span>
+        <Mail size={16} aria-hidden="true" />
+        {publicContacts.email}
+        {!compact && (
+          <>
+            <br />
+            {publicContacts.support}
+          </>
+        )}
+      </span>
+    </div>
+  );
+}
+
 export function MapCard() {
   const { t } = useLanguage();
   return (
@@ -210,7 +249,6 @@ function Footer() {
           <div>
             <Brand />
             <p>{t("footer")}</p>
-            <p className="footer-demo">{t("portfolio")}</p>
           </div>
           <nav aria-label={t("menu")}>
             {navigation.slice(1).map(({ to, label }) => (
@@ -221,12 +259,8 @@ function Footer() {
           </nav>
           <address>
             <strong>{t("contact")}</strong>
-            <span className="footer-demo">{t("demoContacts")}</span>
-            <span>{publicContacts.email}</span>
-            <span>{publicContacts.phone}</span>
-            <span>
-              {map.city} · {t("demoLocation")}
-            </span>
+            <ContactDetails compact />
+            <Link to="/contact">{t("contactForm")}</Link>
             <TelegramLink compact />
           </address>
           <MapCard />

@@ -5,15 +5,12 @@ import {
   CircleCheck,
   CircleAlert,
   ChevronDown,
-  Mail,
-  Phone,
   Send,
   Search,
 } from "lucide-react";
-import { MapCard, TelegramLink } from "./Shell";
+import { ContactDetails, MapCard, TelegramLink } from "./Shell";
 import { Button } from "./ui/button";
 import { groups, topics, useLanguage, type Translate } from "@/lib/content";
-import { map, publicContacts } from "@/lib/site";
 import { selectArticles, type Article } from "@/lib/article";
 import {
   Dialog,
@@ -45,15 +42,19 @@ type Feature = { title: string; text: string; image: string; output?: string };
 function FeatureList({
   entries,
   title,
+  sectionId,
+  initial = 0,
 }: {
+  sectionId?: string;
+  initial?: number;
   entries: Feature[];
   title: string;
 }) {
   const panel = useId();
-  const [picked, setPicked] = useState(0);
+  const [picked, setPicked] = useState(initial);
   const entry = entries[picked];
   return (
-    <section className="page-section frame">
+    <section className="page-section frame" id={sectionId}>
       <h2>{title}</h2>
       <div className="feature-grid">
         <div className="feature-list">
@@ -192,9 +193,10 @@ export function AboutPage() {
   );
 }
 
-export function ServicesPage() {
+export function ServicesPage({ topic }: { topic?: string }) {
   const { t } = useLanguage();
-  const services = topics(t).map((entry) => ({
+  const entries = topics(t);
+  const services = entries.map((entry) => ({
     title: entry.title,
     text: entry.summary + " " + entry.detail,
     image: entry.image,
@@ -214,7 +216,16 @@ export function ServicesPage() {
       <PageTitle title={t("services")}>
         <p>{t("servicesIntro")}</p>
       </PageTitle>
-      <FeatureList title={t("expertise")} entries={services} />
+      <FeatureList
+        key={topic}
+        sectionId="expertise"
+        initial={Math.max(
+          0,
+          entries.findIndex((entry) => entry.id === topic),
+        )}
+        title={t("expertise")}
+        entries={services}
+      />
       <ReviewSteps />
       <Membership />
       <p className="frame caution">{t("warning")}</p>
@@ -625,21 +636,10 @@ export function ContactPage() {
       <section className="page-section frame contact-layout">
         <div className="contact-details">
           <h2>{t("center")}</h2>
-          <dl className="demo-address">
-            <dt>{t("demoContacts")}</dt>
-            <dd>
-              <Mail size={19} />
-              {publicContacts.email}
-            </dd>
-            <dd>
-              <Phone size={19} />
-              {publicContacts.phone}
-            </dd>
-          </dl>
+          <address>
+            <ContactDetails />
+          </address>
           <TelegramLink compact />
-          <p>
-            {map.city} · {t("demoLocation")}
-          </p>
           <MapCard />
         </div>
         <InquiryForm />

@@ -1,11 +1,11 @@
 {
   "intro": {
     "title": "Introduction",
-    "text": "This notice explains how Arven Ridge Digital handles information when you browse the demonstration website or send a message through its contact form."
+    "text": "This notice explains how Arven Ridge Digital handles information when you browse the site or use the contact form."
   },
   "controller": {
     "title": "Data controller",
-    "text": "Arven Ridge Digital is a portfolio brand. The project operator handles inquiries. Use the contact form for privacy requests. The example address and telephone shown on the site are illustrative."
+    "text": "The site operator handles inquiries. Please use the contact form for privacy requests."
   },
   "data": {
     "title": "Personal information we process",
@@ -17,7 +17,7 @@
   },
   "communications": {
     "title": "Telegram and chat",
-    "text": "The demo stores virtual balances, watchlists, case notes, profile preferences and file names and sizes in this browser. Reset them under Security. The Telegram link opens a personal chat. No form data goes to Telegram."
+    "text": "The Telegram link opens a private chat. The contact form does not send any data to Telegram."
   },
   "technical": {
     "title": "Technical information",
@@ -29,7 +29,7 @@
   },
   "providers": {
     "title": "Third-party services",
-    "text": "The project uses Cloudflare Workers for hosting, Resend for form delivery and OpenStreetMap for maps. Loading a map or opening Telegram can disclose connection information to that service."
+    "text": "The site uses Cloudflare Workers for hosting, Resend for form delivery and OpenStreetMap for maps. Loading a map or opening Telegram can disclose connection information to that service."
   },
   "sources": {
     "title": "Journal and external sources",
@@ -37,7 +37,7 @@
   },
   "retention": {
     "title": "Data retention",
-    "text": "Messages may remain in the project inbox while the inquiry is handled and for any subsequent follow-up. Hosting and delivery providers apply their own retention settings."
+    "text": "Messages may remain in the operator’s inbox while the inquiry is handled and for any subsequent follow-up. Hosting and delivery providers apply their own retention settings."
   },
   "security": {
     "title": "Information security",
@@ -57,11 +57,11 @@
   },
   "organization": {
     "title": "Organisation and contact information",
-    "text": "Arven Ridge Digital is a fictional brand for a portfolio project. The Zürich map and contact details are illustrative. Send questions about the project through the contact form."
+    "text": "Arven Ridge Digital and the team profiles, postal address, phone numbers and email addresses are fictional. The map shows central Zürich. Please use the contact form for inquiries."
   },
   "scope": {
     "title": "Scope of activities",
-    "text": "The site demonstrates how digital intelligence, technical investigation and security assessments can be presented online. The portal is a prototype. The site does not hold, manage or transfer customer assets."
+    "text": "The portal simulates transactions with virtual funds. The site does not hold, manage or transfer customer assets."
   },
   "responsibility": {
     "title": "Responsibility for website content",
@@ -89,7 +89,7 @@
   },
   "commitment": {
     "title": "Our commitment",
-    "text": "The project aims to make essential information and navigation usable with different devices and input methods."
+    "text": "The site aims to make essential information and navigation usable with different devices and input methods."
   },
   "standards": {
     "title": "Accessibility standards",

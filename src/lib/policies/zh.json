@@ -1,11 +1,11 @@
 {
   "intro": {
     "title": "简介",
-    "text": "本说明介绍您访问演示网站或使用联系表单发送消息时，Arven Ridge Digital 如何处理信息。"
+    "text": "本说明介绍您访问网站或使用联系表单时，Arven Ridge Digital 如何处理您的信息。"
   },
   "controller": {
     "title": "数据控制者",
-    "text": "Arven Ridge Digital 是作品集品牌。项目运营者负责处理咨询。隐私事项可通过联系表单提出，页面上的地址和电话仅作示例。"
+    "text": "网站运营者负责处理咨询。如有隐私问题，请使用联系表单。"
   },
   "data": {
     "title": "处理的个人信息",
@@ -17,7 +17,7 @@
   },
   "communications": {
     "title": "Telegram 与聊天",
-    "text": "演示版在浏览器中保存虚拟余额、自选、工单备注、资料偏好、文件名和大小。可在安全设置中重置。Telegram 打开私人聊天，不发送表单数据。"
+    "text": "Telegram 链接会打开私人聊天。联系表单不会向 Telegram 发送任何数据。"
   },
   "technical": {
     "title": "技术信息",
@@ -29,7 +29,7 @@
   },
   "providers": {
     "title": "第三方服务",
-    "text": "项目使用 Cloudflare Workers 托管、Resend 投递表单以及 OpenStreetMap 提供地图。加载地图或打开 Telegram 可能向对应服务传输连接信息。"
+    "text": "本网站使用 Cloudflare Workers 托管、Resend 投递表单以及 OpenStreetMap 提供地图。加载地图或打开 Telegram 可能向对应服务传输连接信息。"
   },
   "sources": {
     "title": "期刊与外部来源",
@@ -37,7 +37,7 @@
   },
   "retention": {
     "title": "数据保留",
-    "text": "消息可能在处理咨询及后续沟通期间保留在项目邮箱中。托管和投递服务采用各自的保留设置。"
+    "text": "消息可能在处理咨询及后续沟通期间保留在运营者的邮箱中。托管和投递服务采用各自的保留设置。"
   },
   "security": {
     "title": "信息安全",
@@ -57,11 +57,11 @@
   },
   "organization": {
     "title": "组织与联系信息",
-    "text": "Arven Ridge Digital 是作品集项目的虚构品牌。苏黎世地图和联系信息仅作示例。项目相关问题请通过联系表单发送。"
+    "text": "Arven Ridge Digital、团队资料、邮寄地址、电话号码和电子邮箱均为虚构。地图标注的是苏黎世市中心。如有疑问，请使用联系表单。"
   },
   "scope": {
     "title": "活动范围",
-    "text": "网站演示如何在线介绍数字分析、技术调查和安全评估。客户门户是原型。网站不托管、管理或转移客户资产。"
+    "text": "客户门户使用虚拟资金模拟交易。网站不托管、管理或转移客户资产。"
   },
   "responsibility": {
     "title": "网站内容责任",
@@ -89,7 +89,7 @@
   },
   "commitment": {
     "title": "我们的承诺",
-    "text": "项目力求让基本信息与导航适用于不同设备和输入方式。"
+    "text": "本网站力求让基本信息与导航适用于不同设备和输入方式。"
   },
   "standards": {
     "title": "无障碍标准",

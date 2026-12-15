@@ -148,7 +148,6 @@ export function People() {
           </Dialog>
         ))}
       </div>
-      <p className="portrait-credit">{t("fiction")}</p>
     </section>
   );
 }

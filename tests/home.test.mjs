@@ -1,9 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { cameraAt, route } from "../src/lib/climb.ts";
+import { cameraAt, cameraProgress, route } from "../src/lib/climb.ts";
 import { buildTerrain } from "../src/lib/terrain.ts";
-import { translator, menuLanguages } from "../src/lib/content.ts";
+import { topics, translator, menuLanguages } from "../src/lib/content.ts";
 import { readJournal } from "../src/server/journal.server.ts";
 import { handleContact } from "../src/server/contact.server.ts";
 
@@ -22,6 +22,34 @@ test("all ascent stops have translations, valid pages and different camera posit
   );
   assert.deepEqual(cameraAt(-1), cameraAt(0));
   assert.deepEqual(cameraAt(4), cameraAt(3));
+});
+
+test("each service stop links to the matching translated service", () => {
+  for (const language of [...menuLanguages, "ru"]) {
+    const t = translator(language);
+    const entries = topics(t);
+    assert.deepEqual(
+      route.slice(1).map((point) => point.topic),
+      entries.map((entry) => entry.id),
+    );
+    for (const point of route.slice(1)) {
+      assert.equal(point.id, "services-membership");
+      assert.equal(
+        t(point.title),
+        entries.find((entry) => entry.id === point.topic).title,
+      );
+      assert.ok(t(point.label).trim());
+    }
+  }
+});
+
+test("camera stops within one second and can reverse from a partial transition", () => {
+  const mid = cameraProgress(0, 3, 0.45);
+  assert.ok(Math.abs(mid - 1.5) < 0.001);
+  assert.equal(cameraProgress(mid, 0, 0), mid);
+  assert.equal(cameraProgress(mid, 0, 1), 0);
+  assert.equal(cameraProgress(0, 3, 1), 3);
+  assert.ok(cameraProgress(0, 1, 0.05) < 0.05);
 });
 
 test("the mountain contains measured elevations and upward facing terrain", async () => {

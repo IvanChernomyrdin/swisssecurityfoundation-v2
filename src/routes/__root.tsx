@@ -24,7 +24,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Digital intelligence, investigation and security assessment. An interactive portfolio project.",
+          "Digital intelligence, investigation and security assessment.",
       },
       { name: "referrer", content: "strict-origin-when-cross-origin" },
     ],

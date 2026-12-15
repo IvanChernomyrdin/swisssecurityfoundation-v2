@@ -70,8 +70,8 @@ export function buildTrail(terrain: BufferGeometry) {
       plan.getSpacedPoints(72).map((p) => pointOnMountain(terrain, p.x, p.z)),
     );
     return {
-      guide: new TubeGeometry(surface, subdivisions, 0.007, sides),
-      completed: new TubeGeometry(surface, subdivisions, 0.012, sides),
+      guide: new TubeGeometry(surface, subdivisions, 0.0045, sides),
+      completed: new TubeGeometry(surface, subdivisions, 0.0075, sides),
     };
   });
   const stops = [

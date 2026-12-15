@@ -41,7 +41,7 @@
       #f8fafc 1%,
       #f8fafcf2 14%,
       #f8fafce0 26%,
-      #f8fafc9c 39%,
+      #f8fafcd9 39%,
       #f8fafc26 55%,
       transparent 68%
     ),
@@ -60,192 +60,269 @@
       #0c1019 1%,
       #0c1019f7 15%,
       #0c1019ec 30%,
-      #0c1019a3 47%,
+      #0c1019d9 44%,
       #0c10190f 66%,
       transparent
     ),
     linear-gradient(0deg, #0e12193b, transparent 34%);
 }
 .hero-body {
-  min-height: inherit;
   position: relative;
+  min-height: inherit;
   display: grid;
-  align-items: center;
-  grid-template-columns: minmax(0, 40rem) 1fr;
-  padding-block: 4.5rem;
+  grid-template-rows: 1fr auto;
+  padding-block: clamp(2rem, 6svh, 6rem) clamp(1.25rem, 4svh, 3rem);
+  gap: 3.75rem;
   pointer-events: none;
 }
 .hero-copy {
-  max-width: 41rem;
   align-self: center;
+  width: min(52%, 43rem);
+}
+.hero-index,
+.hero-location,
+.ascent-stop span {
+  font:
+    500 0.73rem/1.35 ui-monospace,
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.095em;
+}
+.hero-index {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: var(--muted);
+  margin-bottom: clamp(1rem, 2.8svh, 2rem);
+}
+.hero-index span {
+  width: 2rem;
+  height: 2px;
+  background: var(--red);
 }
 .chapter {
-  display: block;
-  pointer-events: auto;
-  width: fit-content;
-  animation: chapter-arrive 0.42s ease both;
-  -webkit-user-drag: none;
+  animation: chapter-arrive 0.32s ease-out both;
 }
 .chapter h1 {
-  font-size: clamp(2.85rem, 5.5vw, 6.1rem);
-  line-height: 0.995;
-  letter-spacing: -0.071em;
-  font-weight: 720;
+  font-size: clamp(2.6rem, 4.85vw, 5.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.055em;
+  font-weight: 680;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
 .chapter p {
-  font-size: clamp(1.04rem, 1.38vw, 1.27rem);
-  max-width: 26rem;
-  line-height: 1.58;
+  margin-block: 1.35rem 1.85rem;
+  max-width: min(29rem, 95%);
+  font-size: clamp(1rem, 1.23vw, 1.21rem);
+  line-height: 1.6;
   color: var(--muted);
-  margin: 1.5rem 0 1.2rem;
 }
-.hero-detail {
-  color: var(--ink);
-  font-size: 0.85rem;
-  display: inline-flex;
-  gap: 0.45rem;
+.hero-actions,
+.hero-detail,
+.hero-contact {
+  display: flex;
   align-items: center;
-  font-weight: 700;
+  gap: 0.7rem;
 }
-.chapter:hover .hero-detail {
-  color: var(--red);
+.hero-actions {
+  flex-wrap: wrap;
+  gap: 0.5rem clamp(1.2rem, 2vw, 2.4rem);
+}
+.hero-contact,
+.hero-detail {
+  pointer-events: auto;
+  min-height: 3.15rem;
+  font-weight: 680;
+  font-size: 0.93rem;
 }
 .hero-contact {
-  pointer-events: auto;
-  margin-top: 1.8rem;
-  min-height: 3.25rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 1.2rem;
-  padding: 0 1.12rem;
-  border-radius: 0.45rem;
-  color: white;
-  background: #bc2632;
-  font-weight: 670;
+  padding-inline: 1.25rem;
+  border-radius: 0.32rem;
+  color: #fff;
+  background: #b12234;
 }
 .hero-contact:hover {
-  background: #a21c2c;
+  background: #971c2b;
+}
+.hero-detail:hover {
+  color: var(--red);
 }
 .ascent-ui {
-  position: absolute;
-  right: 0;
-  bottom: clamp(1.25rem, 5vh, 4rem);
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: #0e1b2bea;
+  border-radius: 0.35rem;
+  color: white;
   pointer-events: auto;
+  box-shadow: 0 6px 24px #0e1b2b14;
+}
+.hero-location {
+  position: absolute;
+  bottom: calc(100% + 0.85rem);
+  right: 0;
   display: flex;
   align-items: center;
-  gap: 0.15rem;
-  padding: 0.2rem 0.32rem;
-  border-radius: 2rem;
-  color: #fff;
-  background: #111827b8;
-  border: 1px solid #ffffff3d;
-  backdrop-filter: blur(13px);
+  gap: 0.55rem;
+  color: white;
+  background: #0e1b2bc9;
+  padding: 0.38rem 0.65rem;
+  border-radius: 0.2rem;
+  font-size: 0.64rem;
+  pointer-events: none;
 }
-.ascent-ui button {
-  min-width: 2.52rem;
-  height: 2.52rem;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-}
-.ascent-ui button:hover:enabled {
-  background: #ffffff24;
-}
-.ascent-ui button:disabled {
-  opacity: 0.38;
-}
-.ascent-stops {
+.ascent-stop {
+  position: relative;
   display: flex;
+  gap: clamp(0.65rem, 1.35vw, 1.6rem);
+  align-items: center;
+  min-height: clamp(4.2rem, 9svh, 6rem);
+  padding: 0.75rem clamp(1rem, 2.2vw, 2.6rem);
+  text-align: start;
+  font-size: clamp(0.85rem, 1.12vw, 1.06rem);
+  font-weight: 610;
+  line-height: 1.3;
+  color: #cbd4df;
+  overflow-wrap: anywhere;
+  transition:
+    background 180ms,
+    color 180ms;
 }
-.ascent-stops .ascent-stop {
-  min-width: 1.65rem;
+.ascent-stop + .ascent-stop {
+  border-inline-start: 1px solid #ffffff24;
 }
 .ascent-stop span {
-  display: block;
-  width: 0.44rem;
-  height: 0.44rem;
-  background: #fffc;
-  border-radius: 50%;
+  color: #a7b6c8;
+}
+.ascent-stop::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  transform: scaleX(0);
+  transform-origin: left;
+  background: #ed4254;
+  transition: transform 320ms ease-out;
+}
+.ascent-stop[aria-current]::before {
+  transform: scaleX(1);
+}
+.ascent-stop:hover,
+.ascent-stop[aria-current] {
+  background: #ffffff10;
+  color: white;
 }
 .ascent-stop[aria-current] span {
-  background: #ff6771;
-  outline: 1px solid #ff8e97;
-  outline-offset: 3px;
+  color: #ff8b96;
+}
+.ascent-stop:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -5px;
 }
 @keyframes chapter-arrive {
   from {
-    opacity: 0.15;
-    transform: translateY(9px);
+    opacity: 0.24;
+    transform: translateY(4px);
   }
 }
-@media (min-width: 840px) and (max-width: 1150px) {
-  .hero-body {
-    grid-template-columns: minmax(0, 54%) 1fr;
+@media (max-width: 960px) {
+  .ascent-stop {
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.75rem;
   }
 }
 @media (max-width: 839px) and (orientation: portrait) {
   .hero-body {
-    align-items: start;
-    grid-template-columns: minmax(0, 1fr);
-    padding-top: clamp(1.55rem, 4dvh, 4rem);
-    padding-bottom: 15rem;
+    padding-block: clamp(1.5rem, 4svh, 3rem) 1.25rem;
+    gap: clamp(10rem, 26svh, 18rem);
   }
   .hero-copy {
     align-self: start;
+    width: 100%;
   }
   .chapter h1 {
-    max-width: 17ch;
-    font-size: clamp(2.35rem, 8vw, 5rem);
+    max-width: 19ch;
+    font-size: clamp(2.1rem, 7.7vw, 4.2rem);
   }
   .chapter p {
-    margin: 0.75rem 0 0.58rem;
-    font-size: clamp(0.98rem, 2.4vw, 1.12rem);
-    max-width: 26rem;
+    margin: 0.85rem 0 1.1rem;
+    max-width: 30rem;
+    font-size: 0.98rem;
+    line-height: 1.48;
+  }
+  .hero-actions {
+    gap: 0.3rem 1rem;
+  }
+  .hero-contact,
+  .hero-detail {
+    font-size: 0.86rem;
+    min-height: 2.8rem;
+    gap: 0.4rem;
   }
   .hero-contact {
-    margin-top: 0.9rem;
-    min-height: 2.8rem;
+    padding-inline: 0.9rem;
   }
   .hero-shade {
     background: linear-gradient(
-      #f8fafc 1%,
-      #f8fafcef 25%,
-      #f8fafc85 43%,
-      transparent 66%
+      var(--bg) 8%,
+      color-mix(in srgb, var(--bg) 95%, transparent) 35%,
+      transparent 58%
     );
   }
   .dark .hero-shade {
-    background: linear-gradient(
-      #0c1019,
-      #0c1019f5 24%,
-      #0c101986 42%,
-      transparent 66%
-    );
+    background: linear-gradient(#0c1019 8%, #0c1019f5 35%, transparent 58%);
   }
   .hero-scene {
-    top: 16%;
+    top: 24%;
   }
+}
+@media (max-width: 680px) {
   .ascent-ui {
-    right: 50%;
-    transform: translateX(50%);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ascent-stop {
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 0.55rem;
+    min-height: 3.2rem;
+    font-size: 0.8rem;
+  }
+  .ascent-stop:nth-of-type(3) {
+    border-inline-start: none;
+  }
+  .ascent-stop:nth-of-type(n + 3) {
+    border-top: 1px solid #ffffff24;
+  }
+  .hero-location {
+    font-size: 0.56rem;
   }
 }
 @media (orientation: landscape) and (max-height: 560px) {
   .hero-body {
-    padding-block: 1.35rem;
-    grid-template-columns: minmax(0, 58%) 1fr;
+    padding-block: 1.25rem;
+    gap: 1.5rem;
+  }
+  .hero-copy {
+    width: 63%;
+  }
+  .hero-index,
+  .hero-location {
+    display: none;
   }
   .chapter h1 {
-    font-size: clamp(2.1rem, 7.8dvh, 4rem);
+    font-size: clamp(2rem, 7dvh, 3rem);
   }
   .chapter p {
-    margin: 0.55rem 0 0.35rem;
-    font-size: 0.95rem;
+    margin-block: 0.6rem;
+    font-size: 0.92rem;
   }
-  .hero-contact {
-    margin-top: 0.6rem;
-    min-height: 2.55rem;
+  .hero-contact,
+  .hero-detail {
+    min-height: 2.65rem;
   }
 }

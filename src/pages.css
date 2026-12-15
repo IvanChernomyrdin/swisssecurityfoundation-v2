@@ -181,6 +181,27 @@
   grid-template-columns: minmax(0, 0.88fr) minmax(0, 1fr);
   gap: clamp(2rem, 6vw, 6rem);
 }
+.contact-lines {
+  display: grid;
+  gap: 0.65rem;
+  font-style: normal;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.contact-lines > span {
+  position: relative;
+  padding-inline-start: 1.55rem;
+}
+.contact-lines svg {
+  position: absolute;
+  inset-inline-start: 0;
+  top: calc(0.775em - 8px);
+  color: var(--muted);
+}
+.contact-details address,
+.policy-copy address {
+  margin-block: 1rem;
+}
 .contact-details > a {
   display: flex;
   align-items: center;
@@ -314,9 +335,6 @@
   max-width: 27ch;
   font-size: 0.85rem;
 }
-.footer-grid .footer-demo {
-  font-size: 0.75rem;
-}
 .footer a:hover {
   color: var(--red);
 }
@@ -386,25 +404,6 @@
   }
 }
 
-.demo-address {
-  margin-block: 1.15rem;
-  display: grid;
-  gap: 0.6rem;
-}
-.demo-address dt {
-  color: var(--muted);
-  font-size: 0.88rem;
-}
-.demo-address dd {
-  display: flex;
-  align-items: center;
-  gap: 0.62rem;
-  overflow-wrap: anywhere;
-}
-.demo-address svg {
-  color: var(--muted);
-  flex-shrink: 0;
-}
 .footer-grid address .telegram-link {
   display: inline-flex;
   gap: 0.38rem;
@@ -485,16 +484,6 @@
 }
 .policy-copy details p {
   margin-top: 0.55rem;
-}
-.policy-address {
-  font-style: normal;
-  display: grid;
-  gap: 0.28rem;
-  margin-block: 0.8rem 0.35rem;
-  padding: 0.8rem 1rem;
-  background: var(--paper);
-  border-radius: var(--corner);
-  overflow-wrap: anywhere;
 }
 .policy-signature {
   border-top: 1px solid var(--line);
