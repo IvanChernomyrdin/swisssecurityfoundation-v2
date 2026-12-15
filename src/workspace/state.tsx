@@ -41,8 +41,8 @@ function useWorkspace(user: Identity) {
     let live = true;
     const check = async () => {
       if (document.hidden) return;
-      const next = await session().catch(() => null);
-      if (live && next?.id !== user.id) leave();
+      const next = await session().catch(() => undefined);
+      if (live && next !== undefined && next?.id !== user.id) leave();
     };
     const restore = (event: PageTransitionEvent) => {
       if (event.persisted) location.reload();

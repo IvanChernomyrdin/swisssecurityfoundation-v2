@@ -16,17 +16,18 @@ function Cases() {
   const [selected, open] = useState("");
   const active = account.cases.find((c) => c.id === selected);
   function update(close = false) {
+    if (!active) return;
+    const text = note.trim();
     patch({
-      cases: account.cases.map((c) =>
-        c.id === selected
-          ? {
-              ...c,
-              closed: close,
-              time: Date.now(),
-              notes: close ? c.notes : [...c.notes, note.trim()],
-            }
-          : c,
-      ),
+      cases: [
+        {
+          ...active,
+          closed: close,
+          time: Date.now(),
+          notes: text ? [...active.notes, text] : active.notes,
+        },
+        ...account.cases.filter((c) => c.id !== selected),
+      ],
     });
     write("");
   }
@@ -72,7 +73,11 @@ function Cases() {
                 {n}
               </div>
             ))}
-            {!active.closed && (
+            {active.closed ? (
+              <button className="wd-secondary" onClick={() => update()}>
+                {t("reopenCase")}
+              </button>
+            ) : (
               <form
                 className="wd-form"
                 onSubmit={(e) => {
@@ -237,6 +242,89 @@ function Documents() {
     </div>
   );
 }
+function Accounts() {
+  const { t, user, account, ledger, format, show, funds } = useData();
+  const assets = Object.keys(ledger?.balances ?? {})
+    .filter((symbol) => funds(symbol).total > 0)
+    .sort();
+  return (
+    <div className="wd-grid">
+      <section className="wd-card wd-stack">
+        <h2>{t("accountsPage")}</h2>
+        <dl className="wd-dl">
+          <div>
+            <dt>{t("displayName")}</dt>
+            <dd>{account.name}</dd>
+          </div>
+          <div>
+            <dt>{t("reference")}</dt>
+            <dd>{user.id}</dd>
+          </div>
+          <div>
+            <dt>{t("statusLabel")}</dt>
+            <dd>{t("sandbox")}</dd>
+          </div>
+        </dl>
+        <p>{t("demoHint")}</p>
+        <div className="wd-buttons">
+          <Link
+            className="wd-primary"
+            to="/app/$page"
+            params={{ page: "deposit" }}
+          >
+            {t("deposit")}
+          </Link>
+          <Link
+            className="wd-secondary"
+            to="/app/$page"
+            params={{ page: "transactions" }}
+          >
+            {t("history")}
+          </Link>
+        </div>
+      </section>
+      <section className="wd-card">
+        <h2>{t("wallet")}</h2>
+        {!assets.length && (
+          <Link
+            className="wd-fund-link"
+            to="/app/$page"
+            params={{ page: "deposit" }}
+          >
+            {t("emptyWallet")} →
+          </Link>
+        )}
+        {assets.map((symbol) => {
+          const { available, reserved } = funds(symbol);
+          return (
+            <div className="wd-watch wd-row" key={symbol}>
+              <span>
+                {symbol}
+                <small>
+                  {t("available")} · {show(format(available))}
+                </small>
+                <small>
+                  {t("locked")} · {show(format(reserved))}
+                </small>
+              </span>
+              {available > 0 && (
+                <Link
+                  className="wd-secondary"
+                  to="/app/$page"
+                  params={{ page: "withdraw" }}
+                  search={{ asset: symbol }}
+                >
+                  {t("withdraw")} →
+                </Link>
+              )}
+            </div>
+          );
+        })}
+      </section>
+    </div>
+  );
+}
+
 export function Services({ page }: { page: Page }) {
   const {
     account,
@@ -255,6 +343,7 @@ export function Services({ page }: { page: Page }) {
   const [saved, done] = useState(false);
   const [reset, ask] = useState(false);
   const preferences = useContext(WorkspacePreferences);
+  if (page === "accounts") return <Accounts />;
   if (page === "cases") return <Cases />;
   if (page === "documents") return <Documents />;
   return (
@@ -372,9 +461,7 @@ export function Services({ page }: { page: Page }) {
           </>
         ) : (
           <>
-            <h2>
-              {t(page === "verification" ? "verification" : "accountsPage")}
-            </h2>
+            <h2>{t("verification")}</h2>
             <dl className="wd-dl">
               <div>
                 <dt>{t("reference")}</dt>

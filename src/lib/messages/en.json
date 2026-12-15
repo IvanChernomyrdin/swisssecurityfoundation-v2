@@ -324,5 +324,10 @@
   "insufficient": "Insufficient available balance.",
   "ledgerError": "Cannot update the wallet. Refresh before continuing.",
   "noPrice": "Price unavailable for this pair.",
-  "after": "After settlement"
+  "after": "After settlement",
+  "dateFrom": "From",
+  "dateUntil": "Through",
+  "repeatOrder": "Repeat transaction",
+  "noEntries": "No matching entries.",
+  "reopenCase": "Reopen case"
 }

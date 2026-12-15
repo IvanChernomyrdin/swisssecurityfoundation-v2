@@ -324,5 +324,10 @@
   "insufficient": "Saldo disponibile insufficiente.",
   "ledgerError": "Portafoglio non disponibile. Aggiorna la pagina.",
   "noPrice": "Prezzo non disponibile per questa coppia.",
-  "after": "Dopo il regolamento"
+  "after": "Dopo il regolamento",
+  "dateFrom": "Dal",
+  "dateUntil": "Al",
+  "repeatOrder": "Ripeti operazione",
+  "noEntries": "Nessun risultato.",
+  "reopenCase": "Riapri il caso"
 }

@@ -324,5 +324,10 @@
   "insufficient": "Nicht genug verfügbares Guthaben.",
   "ledgerError": "Wallet nicht erreichbar. Bitte aktualisieren.",
   "noPrice": "Kein Kurs für dieses Paar verfügbar.",
-  "after": "Nach der Buchung"
+  "after": "Nach der Buchung",
+  "dateFrom": "Von",
+  "dateUntil": "Bis",
+  "repeatOrder": "Transaktion wiederholen",
+  "noEntries": "Keine Treffer.",
+  "reopenCase": "Fall wieder öffnen"
 }

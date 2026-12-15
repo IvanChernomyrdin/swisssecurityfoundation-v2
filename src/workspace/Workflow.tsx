@@ -19,6 +19,9 @@ import { useData } from "./state";
 import {
   fiat,
   tradeDefaults,
+  repeatDraft,
+  quotePair,
+  filterActivity,
   methods,
   normalizeAmount,
   fraction,
@@ -96,15 +99,13 @@ export function Activity({
   const [query, find] = useState("");
   const [filter, choose] = useState("");
   const [status, change] = useState("");
-  const orders = all.filter(
-    (o) =>
-      (!type || o.type === type) &&
-      (!filter || o.type === filter) &&
-      (!status || o.status === status) &&
-      [o.id, o.asset, o.to, t(o.type)]
-        .join(" ")
-        .toLowerCase()
-        .includes(query.toLowerCase().trim()),
+  const [from, setFrom] = useState("");
+  const [until, setUntil] = useState("");
+  const filtering = !!(query || filter || status || from || until);
+  const orders = filterActivity(
+    all,
+    { query, type: type ?? filter, status, from, until },
+    t,
   );
   const rows = recent ? orders.slice(0, 4) : orders;
   return (
@@ -122,7 +123,7 @@ export function Activity({
             onClick={() => csv(rows)}
           >
             <Download size={15} />
-            {t("download")}
+            {t("download")} · {rows.length}
           </button>
         )}
       </div>
@@ -162,13 +163,45 @@ export function Activity({
               </option>
             ))}
           </select>
+          <label className="wd-date">
+            {t("dateFrom")}
+            <input
+              type="date"
+              value={from}
+              max={until || undefined}
+              onChange={(e) => setFrom(e.target.value)}
+            />
+          </label>
+          <label className="wd-date">
+            {t("dateUntil")}
+            <input
+              type="date"
+              value={until}
+              min={from || undefined}
+              onChange={(e) => setUntil(e.target.value)}
+            />
+          </label>
+          {filtering && (
+            <button
+              className="wd-secondary"
+              onClick={() => {
+                find("");
+                choose("");
+                change("");
+                setFrom("");
+                setUntil("");
+              }}
+            >
+              {t("reset")}
+            </button>
+          )}
         </div>
       )}
       {problem && !type && <p role="alert">{t(problem)}</p>}
       {!rows.length ? (
         <div className="wd-empty">
           <History size={22} />
-          {t(query || filter || status ? "noMatch" : "empty")}
+          {t(filtering ? "noEntries" : "empty")}
           {!all.length && !type && (
             <Link to="/app/$page" params={{ page: "deposit" }}>
               {t("deposit")} →
@@ -298,6 +331,16 @@ export function Activity({
                 <dd>{detail.id}</dd>
               </div>
             </dl>
+            {!type && detail.status !== "pending" && (
+              <Link
+                className="wd-primary"
+                to="/app/$page"
+                params={{ page: detail.type }}
+                search={{ repeat: detail.id }}
+              >
+                {t("repeatOrder")} <ArrowRight size={16} />
+              </Link>
+            )}
             {detail.status === "pending" && (
               <button
                 className="wd-secondary"
@@ -317,7 +360,9 @@ export function Activity({
 export function Workflow({
   type,
   initialAsset,
+  repeat,
 }: {
+  repeat?: string;
   type: Method;
   initialAsset?: string;
 }) {
@@ -344,15 +389,29 @@ export function Workflow({
   const conversion = swap || buy || sell;
   const deposit = type === "deposit",
     trade = conversion || type === "c2b" || type === "p2p";
-  const [defaults] = useState(() => tradeDefaults(type, initialAsset, held));
+  const [draft] = useState(() =>
+    repeat ? repeatDraft(orders, repeat, type) : undefined,
+  );
+  const [defaults] = useState(
+    () => draft ?? tradeDefaults(type, initialAsset, held),
+  );
   const [bank, method] = useState(fiat(defaults.from));
   const [from, pay] = useState(defaults.from);
   const [to, get] = useState(defaults.to);
-  const [amount, enter] = useState("");
+  const [amount, enter] = useState(draft?.amount ?? "");
   const [offer, quote] = useState<Offer>();
   const [seconds, remaining] = useState(60);
   const [receipt, issued] = useState<string>();
-  const order = receipt ? orders.find((o) => o.id === receipt) : undefined;
+  // A refresh can recover a confirmed transaction if its POST response was lost.
+  const reference = receipt ?? offer?.id;
+  const order = reference ? orders.find((o) => o.id === reference) : undefined;
+  useEffect(() => {
+    if (offer && order) {
+      issued(order.id);
+      quote(undefined);
+      setProblem(undefined);
+    }
+  }, [offer, order, setProblem]);
   const inventory =
     type === "withdraw"
       ? [
@@ -379,7 +438,8 @@ export function Workflow({
       (swap ? !fiat(q.symbol) : fiat(q.symbol) !== bank),
   );
   const dest = targets.find((q) => q.symbol === to) ?? targets[0];
-  const asset = order?.asset ?? offer?.asset ?? selected.symbol;
+  const pair = quotePair(from, trade ? to : "", options, targets);
+  const asset = order?.asset ?? offer?.asset ?? from;
   const available = funds(asset).available;
   const stage = order ? 2 : offer ? 1 : 0;
   const details = order ?? offer;
@@ -421,6 +481,10 @@ export function Workflow({
     enter("");
   }
   async function calculate() {
+    if (!pair) {
+      setProblem("noPrice");
+      return;
+    }
     const value = normalizeAmount(amount);
     if (!value) {
       setProblem("invalidAmount");
@@ -432,9 +496,8 @@ export function Workflow({
     }
     const data = await requestQuote({
       kind: type,
-      asset: selected.symbol,
+      ...pair,
       amount: value,
-      target: trade ? dest.symbol : "",
     });
     if (data) {
       quote(data);
@@ -449,12 +512,25 @@ export function Workflow({
       quote(undefined);
     }
   }
+  if (repeat && !draft) {
+    return (
+      <section className="wd-card">
+        <p role="alert">{t("noEntries")}</p>
+        <Link
+          className="wd-fund-link"
+          to="/app/$page"
+          params={{ page: "transactions" }}
+        >
+          {t("history")} →
+        </Link>
+      </section>
+    );
+  }
   if (
     !details &&
     ((initialAsset && !inventory.some((q) => q.symbol === initialAsset)) ||
       (swap && initialAsset && fiat(initialAsset)) ||
-      (trade && (!dest || dest.symbol !== to)) ||
-      !options.some((q) => q.symbol === from))
+      !pair)
   ) {
     return (
       <section className="wd-card">
@@ -624,8 +700,9 @@ export function Workflow({
                         method(flag);
                         pay(
                           (!deposit &&
-                            held.find((q) => fiat(q.symbol) === flag)
-                              ?.symbol) ||
+                            held.find(
+                              (q) => fiat(q.symbol) === flag && q.available > 0,
+                            )?.symbol) ||
                             (flag ? "USD" : "BTC"),
                         );
                         get(flag ? "BTC" : "USD");
@@ -796,11 +873,8 @@ export function Workflow({
                   {t("price")} · {asset}
                 </dt>
                 <dd>
-                  {selected.price
-                    ? usd(
-                        quotes.find((q) => q.symbol === asset)?.price ??
-                          selected.price,
-                      )
+                  {selected.symbol === asset && selected.price
+                    ? usd(selected.price)
                     : "—"}
                 </dd>
               </div>

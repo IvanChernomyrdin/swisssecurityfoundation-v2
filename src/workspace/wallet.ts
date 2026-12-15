@@ -1,5 +1,6 @@
-import { useEffect, useCallback, useRef, useState } from "react";
+import { useEffect, useCallback, useMemo, useRef, useState } from "react";
 import { emptyFunds, type Ledger, type Offer } from "./model";
+import { ledgerReader } from "./ledger-reader";
 import { clearSandbox } from "@/lib/session";
 
 type Problem =
@@ -44,20 +45,21 @@ export function useWallet(owner: string) {
   const [writing, lock] = useState(false);
   const writeLock = useRef(false);
   const pending = ledger?.orders.some((o) => o.status === "pending");
-  const serial = useRef(0);
-  const sync = useCallback(async () => {
-    if (writeLock.current) return;
-    const seq = ++serial.current;
-    try {
-      const data = await api<Ledger>(owner);
-      if (seq === serial.current) {
-        update(data);
-        fail(false);
-      }
-    } catch {
-      if (seq === serial.current) fail(true);
-    }
-  }, [owner]);
+  const reader = useMemo(
+    () =>
+      ledgerReader(
+        () => api<Ledger>(owner),
+        (data) => {
+          update(data);
+          fail(false);
+        },
+        () => fail(true),
+      ),
+    [owner],
+  );
+  const sync = useCallback(() => {
+    if (!writeLock.current) return reader.sync();
+  }, [reader]);
   useEffect(() => {
     void sync();
     const check = () => {
@@ -67,17 +69,18 @@ export function useWallet(owner: string) {
     document.addEventListener("visibilitychange", check);
     const timer = setInterval(check, pending ? 900 : 15000);
     return () => {
+      reader.invalidate();
       clearInterval(timer);
       window.removeEventListener("focus", check);
       document.removeEventListener("visibilitychange", check);
     };
-  }, [sync, pending]);
+  }, [reader, sync, pending]);
   async function send<T>(action: string, fields: Record<string, string>) {
     if (writeLock.current) return;
     writeLock.current = true;
     lock(true);
     setProblem(undefined);
-    serial.current++;
+    reader.invalidate();
     let failed = false;
     try {
       const reply = await api<T>(owner, { ...fields, action });

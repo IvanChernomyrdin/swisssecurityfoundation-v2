@@ -1190,3 +1190,21 @@ html:has(.wd) {
     z-index: 0;
   }
 }
+
+.wd-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.wd-date input {
+  border: 1px solid var(--edge);
+  border-radius: 0.56rem;
+  padding: 0.6rem;
+  background: var(--tile);
+  color: var(--ink);
+}
+.dark .wd-date input {
+  color-scheme: dark;
+}

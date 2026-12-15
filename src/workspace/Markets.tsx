@@ -586,7 +586,7 @@ export function Directory({ market }: { market: boolean }) {
             </tbody>
           </table>
         </div>
-        {!filtered.length && <p className="wd-empty">{t("noMatch")}</p>}
+        {!filtered.length && <p className="wd-empty">{t("noEntries")}</p>}
         <p className="wd-small">
           {filtered.length} / {quotes.length} · {t("wallet")} {held.length}
         </p>

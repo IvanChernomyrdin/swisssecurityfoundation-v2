@@ -324,5 +324,10 @@
   "insufficient": "可用余额不足。",
   "ledgerError": "无法更新钱包，请刷新页面。",
   "noPrice": "该交易对暂无报价。",
-  "after": "结算后"
+  "after": "结算后",
+  "dateFrom": "开始日期",
+  "dateUntil": "结束日期",
+  "repeatOrder": "再次交易",
+  "noEntries": "没有匹配的记录。",
+  "reopenCase": "重新打开案件"
 }

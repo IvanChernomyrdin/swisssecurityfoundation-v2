@@ -75,7 +75,7 @@ const sections = [
   pages.slice(end + 3),
 ];
 function Frame({ page }: { page: Page }) {
-  const { asset } = useSearch({ from: "/app/$page" });
+  const { asset, repeat } = useSearch({ from: "/app/$page" });
   const {
     pricesReady,
     t,
@@ -221,7 +221,7 @@ function Frame({ page }: { page: Page }) {
               <button onClick={() => void sync()}>{t("refresh")} ↻</button>
             </p>
           )}
-          {(!ledger && pages.indexOf(page) < end - 1) ||
+          {(!ledger && (pages.indexOf(page) < end || page === "accounts")) ||
           (!pricesReady && methods.some((m) => m === page)) ? (
             <div className="wd-empty" role="status">
               {ledgerError ? "—" : "…"}
@@ -234,7 +234,8 @@ function Frame({ page }: { page: Page }) {
             <Activity />
           ) : methods.some((m) => m === page) ? (
             <Workflow
-              key={page + ":" + (asset ?? "")}
+              key={page + ":" + (repeat ?? asset ?? "")}
+              repeat={repeat}
               type={page as Method}
               initialAsset={asset}
             />

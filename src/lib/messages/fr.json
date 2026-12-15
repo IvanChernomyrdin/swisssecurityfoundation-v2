@@ -324,5 +324,10 @@
   "insufficient": "Solde disponible insuffisant.",
   "ledgerError": "Portefeuille indisponible. Actualisez la page.",
   "noPrice": "Cours indisponible pour cette paire.",
-  "after": "Après règlement"
+  "after": "Après règlement",
+  "dateFrom": "Du",
+  "dateUntil": "Au",
+  "repeatOrder": "Répéter l’opération",
+  "noEntries": "Aucun résultat.",
+  "reopenCase": "Rouvrir le dossier"
 }

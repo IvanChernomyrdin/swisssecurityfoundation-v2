@@ -176,3 +176,57 @@ export function fraction(available: number, percent: number) {
     (units % 100000000n).toString().padStart(8, "0")
   );
 }
+
+// A repeat only supplies editable fields. Prices and fees come from a new quote.
+export function repeatDraft(orders: Order[], id: string, type: Method) {
+  const prior = orders.find((o) => o.id === id && o.type === type);
+  if (!prior || prior.status === "pending") return;
+  return {
+    from: prior.asset,
+    to: prior.to || (fiat(prior.asset) ? "BTC" : "USD"),
+    amount: prior.amount.toFixed(8).replace(/\.?0+$/, ""),
+  };
+}
+
+export function quotePair(
+  from: string,
+  target: string,
+  sources: { symbol: string }[],
+  targets: { symbol: string }[],
+) {
+  if (!sources.some((q) => q.symbol === from)) return;
+  if (target && !targets.some((q) => q.symbol === target)) return;
+  return { asset: from, target };
+}
+
+export function filterActivity(
+  orders: Order[],
+  filters: {
+    query: string;
+    type: string;
+    status: string;
+    from: string;
+    until: string;
+  },
+  label: (type: Method) => string,
+) {
+  const term = filters.query.trim().replace(/^#/, "").toLowerCase();
+  const start = filters.from
+    ? new Date(filters.from + "T00:00:00").getTime()
+    : -Infinity;
+  // Advance by a calendar day so local daylight saving changes are respected.
+  const end = new Date(filters.until + "T00:00:00");
+  const limit = filters.until ? end.setDate(end.getDate() + 1) : Infinity;
+  return orders.filter(
+    (o) =>
+      (!filters.type || o.type === filters.type) &&
+      (!filters.status || o.status === filters.status) &&
+      o.time >= start &&
+      o.time < limit &&
+      (!term ||
+        [o.id, o.asset, o.to, label(o.type)]
+          .join(" ")
+          .toLowerCase()
+          .includes(term)),
+  );
+}
